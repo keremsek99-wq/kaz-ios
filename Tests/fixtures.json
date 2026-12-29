@@ -8,7 +8,8 @@
    "kural": "TANIDIK",
    "neden": "Garanti BBVA adı geçiyor, şüpheli bir şey yok.",
    "klasor": "İşlemler",
-   "alt": "Finans"
+   "alt": "Finans",
+   "koruma": "banka"
   }
  },
  {
@@ -20,7 +21,8 @@
    "kural": "KOD",
    "neden": "Doğrulama kodu, hep geçer.",
    "klasor": "Mesajlar",
-   "alt": ""
+   "alt": "",
+   "koruma": "kod"
   }
  },
  {
@@ -32,7 +34,8 @@
    "kural": "TANIDIK",
    "neden": "Ziraat adı geçiyor, şüpheli bir şey yok.",
    "klasor": "İşlemler",
-   "alt": "Finans"
+   "alt": "Finans",
+   "koruma": "banka"
   }
  },
  {
@@ -44,7 +47,8 @@
    "kural": "TANIDIK",
    "neden": "İş Bankası ve link kendi sitesi.",
    "klasor": "İşlemler",
-   "alt": "Finans"
+   "alt": "Finans",
+   "koruma": ""
   }
  },
  {
@@ -56,7 +60,8 @@
    "kural": "TANIDIK",
    "neden": "Yapı Kredi adı geçiyor, şüpheli bir şey yok.",
    "klasor": "Mesajlar",
-   "alt": ""
+   "alt": "",
+   "koruma": ""
   }
  },
  {
@@ -68,7 +73,8 @@
    "kural": "TANIDIK",
    "neden": "PTT ve link kendi sitesi.",
    "klasor": "İşlemler",
-   "alt": "Siparişler"
+   "alt": "Siparişler",
+   "koruma": ""
   }
  },
  {
@@ -80,7 +86,8 @@
    "kural": "KOD",
    "neden": "Doğrulama kodu, hep geçer.",
    "klasor": "Mesajlar",
-   "alt": ""
+   "alt": "",
+   "koruma": ""
   }
  },
  {
@@ -92,7 +99,8 @@
    "kural": "TANIDIK",
    "neden": "Yurtiçi Kargo ve link kendi sitesi.",
    "klasor": "İşlemler",
-   "alt": "Siparişler"
+   "alt": "Siparişler",
+   "koruma": ""
   }
  },
  {
@@ -104,7 +112,8 @@
    "kural": "TANIDIK",
    "neden": "Trendyol ve link kendi sitesi.",
    "klasor": "İşlemler",
-   "alt": "Siparişler"
+   "alt": "Siparişler",
+   "koruma": ""
   }
  },
  {
@@ -116,7 +125,8 @@
    "kural": "TANIDIK",
    "neden": "Trendyol ve link kendi sitesi.",
    "klasor": "İşlemler",
-   "alt": "Siparişler"
+   "alt": "Siparişler",
+   "koruma": ""
   }
  },
  {
@@ -128,7 +138,8 @@
    "kural": "KOD",
    "neden": "Doğrulama kodu, hep geçer.",
    "klasor": "Mesajlar",
-   "alt": ""
+   "alt": "",
+   "koruma": "kod"
   }
  },
  {
@@ -140,7 +151,8 @@
    "kural": "TANIDIK",
    "neden": "MHRS adı geçiyor, şüpheli bir şey yok.",
    "klasor": "İşlemler",
-   "alt": "Hatırlatmalar"
+   "alt": "Hatırlatmalar",
+   "koruma": "randevu"
   }
  },
  {
@@ -152,7 +164,8 @@
    "kural": "SADE",
    "neden": "Şüpheli bir şey görmedim.",
    "klasor": "Mesajlar",
-   "alt": ""
+   "alt": "",
+   "koruma": ""
   }
  },
  {
@@ -164,7 +177,8 @@
    "kural": "SADE",
    "neden": "Şüpheli bir şey görmedim.",
    "klasor": "Mesajlar",
-   "alt": ""
+   "alt": "",
+   "koruma": ""
   }
  },
  {
@@ -176,7 +190,8 @@
    "kural": "SADE",
    "neden": "Şüpheli bir şey görmedim.",
    "klasor": "Mesajlar",
-   "alt": ""
+   "alt": "",
+   "koruma": ""
   }
  },
  {
@@ -188,7 +203,8 @@
    "kural": "TANIDIK",
    "neden": "Turkcell ve link kendi sitesi.",
    "klasor": "İşlemler",
-   "alt": "Finans"
+   "alt": "Finans",
+   "koruma": "fatura"
   }
  },
  {
@@ -200,7 +216,8 @@
    "kural": "SADE",
    "neden": "Şüpheli bir şey görmedim.",
    "klasor": "İşlemler",
-   "alt": "Finans"
+   "alt": "Finans",
+   "koruma": "fatura"
   }
  },
  {
@@ -212,7 +229,8 @@
    "kural": "TANIDIK",
    "neden": "e-Devlet adı geçiyor, şüpheli bir şey yok.",
    "klasor": "İşlemler",
-   "alt": "Kamu"
+   "alt": "Kamu",
+   "koruma": "kamu"
   }
  },
  {
@@ -224,7 +242,8 @@
    "kural": "SADE",
    "neden": "Şüpheli bir şey görmedim.",
    "klasor": "İşlemler",
-   "alt": "Hatırlatmalar"
+   "alt": "Hatırlatmalar",
+   "koruma": "randevu"
   }
  },
  {
@@ -236,7 +255,8 @@
    "kural": "KOD",
    "neden": "Doğrulama kodu, hep geçer.",
    "klasor": "Mesajlar",
-   "alt": ""
+   "alt": "",
+   "koruma": "kod"
   }
  },
  {
@@ -248,7 +268,8 @@
    "kural": "TANIDIK",
    "neden": "Garanti BBVA adı geçiyor, şüpheli bir şey yok.",
    "klasor": "İşlemler",
-   "alt": "Finans"
+   "alt": "Finans",
+   "koruma": ""
   }
  },
  {
@@ -260,7 +281,8 @@
    "kural": "TANIDIK",
    "neden": "Garanti BBVA adı geçiyor, şüpheli bir şey yok.",
    "klasor": "İşlemler",
-   "alt": "Finans"
+   "alt": "Finans",
+   "koruma": ""
   }
  },
  {
@@ -272,7 +294,8 @@
    "kural": "SADE",
    "neden": "Şüpheli bir şey görmedim.",
    "klasor": "Mesajlar",
-   "alt": ""
+   "alt": "",
+   "koruma": ""
   }
  },
  {
@@ -284,7 +307,8 @@
    "kural": "TANIDIK",
    "neden": "Enpara adı geçiyor, şüpheli bir şey yok.",
    "klasor": "İşlemler",
-   "alt": "Finans"
+   "alt": "Finans",
+   "koruma": ""
   }
  },
  {
@@ -295,8 +319,9 @@
    "karar": "emin",
    "kural": "LINK",
    "neden": "Linki tanımıyorum: maps.app.goo.gl. Açmadan önce göndereni doğrula.",
-   "klasor": "İşlemler",
-   "alt": "Hatırlatmalar"
+   "klasor": "Mesajlar",
+   "alt": "",
+   "koruma": ""
   }
  },
  {
@@ -308,7 +333,8 @@
    "kural": "TANIDIK",
    "neden": "Kuveyt Türk adı geçiyor, şüpheli bir şey yok.",
    "klasor": "Mesajlar",
-   "alt": ""
+   "alt": "",
+   "koruma": ""
   }
  },
  {
@@ -320,7 +346,8 @@
    "kural": "BAHIS",
    "neden": "Bahis veya kumar mesajı.",
    "klasor": "Gereksiz",
-   "alt": ""
+   "alt": "",
+   "koruma": ""
   }
  },
  {
@@ -332,7 +359,8 @@
    "kural": "BAHIS",
    "neden": "Bahis veya kumar mesajı.",
    "klasor": "Gereksiz",
-   "alt": ""
+   "alt": "",
+   "koruma": ""
   }
  },
  {
@@ -344,7 +372,8 @@
    "kural": "BAHIS",
    "neden": "Bahis veya kumar mesajı.",
    "klasor": "Gereksiz",
-   "alt": ""
+   "alt": "",
+   "koruma": ""
   }
  },
  {
@@ -356,7 +385,8 @@
    "kural": "BAHIS",
    "neden": "Bahis veya kumar mesajı.",
    "klasor": "Gereksiz",
-   "alt": ""
+   "alt": "",
+   "koruma": ""
   }
  },
  {
@@ -368,7 +398,8 @@
    "kural": "BAHIS",
    "neden": "Bahis veya kumar mesajı.",
    "klasor": "Gereksiz",
-   "alt": ""
+   "alt": "",
+   "koruma": ""
   }
  },
  {
@@ -377,10 +408,11 @@
   "tur": "spam",
   "beklenen": {
    "karar": "sahte",
-   "kural": "TAKLIT",
-   "neden": "PTT adını kullanıyor ama link ptt-adres.top adresine gidiyor.",
+   "kural": "SAHTEADRES",
+   "neden": "Kurum adını taklit eden bir adrese yolluyor: ptt-adres.top.",
    "klasor": "Gereksiz",
-   "alt": ""
+   "alt": "",
+   "koruma": ""
   }
  },
  {
@@ -389,10 +421,11 @@
   "tur": "spam",
   "beklenen": {
    "karar": "sahte",
-   "kural": "TAKLIT",
-   "neden": "PTT adını kullanıyor ama link pttkargo-odeme.xyz adresine gidiyor.",
+   "kural": "SAHTEADRES",
+   "neden": "Kurum adını taklit eden bir adrese yolluyor: pttkargo-odeme.xyz.",
    "klasor": "Gereksiz",
-   "alt": ""
+   "alt": "",
+   "koruma": ""
   }
  },
  {
@@ -404,7 +437,8 @@
    "kural": "HGS",
    "neden": "Sahte geçiş borcu kalıbı. Borcunu yalnızca e-Devlet, PTT ya da KGM’den sorgula.",
    "klasor": "Gereksiz",
-   "alt": ""
+   "alt": "",
+   "koruma": ""
   }
  },
  {
@@ -413,10 +447,11 @@
   "tur": "spam",
   "beklenen": {
    "karar": "sahte",
-   "kural": "TAKLIT",
-   "neden": "Garanti BBVA adını kullanıyor ama link garanti-guvenlik.com adresine gidiyor.",
+   "kural": "SAHTEADRES",
+   "neden": "Kurum adını taklit eden bir adrese yolluyor: garanti-guvenlik.com.",
    "klasor": "Gereksiz",
-   "alt": ""
+   "alt": "",
+   "koruma": ""
   }
  },
  {
@@ -425,10 +460,11 @@
   "tur": "spam",
   "beklenen": {
    "karar": "sahte",
-   "kural": "TAKLIT",
-   "neden": "e-Devlet adını kullanıyor ama link turkiye-gov-tr.info adresine gidiyor.",
+   "kural": "SAHTEADRES",
+   "neden": "Acele ettirip güvenilmez bir adrese yolluyor: turkiye-gov-tr.info.",
    "klasor": "Gereksiz",
-   "alt": ""
+   "alt": "",
+   "koruma": ""
   }
  },
  {
@@ -437,10 +473,11 @@
   "tur": "spam",
   "beklenen": {
    "karar": "sahte",
-   "kural": "SAHTELINK",
-   "neden": "Acele ettiriyor ve link tanımadığım aidat-iade.online adresine gidiyor.",
+   "kural": "SAHTEADRES",
+   "neden": "Acele ettirip güvenilmez bir adrese yolluyor: aidat-iade.online.",
    "klasor": "Gereksiz",
-   "alt": ""
+   "alt": "",
+   "koruma": ""
   }
  },
  {
@@ -452,7 +489,8 @@
    "kural": "HUKUKLINK",
    "neden": "Hukuki bir konuyla korkutup icra-dosya.link adresine yolluyor. Resmî tebligat e-Devlet ve UYAP’tan gelir.",
    "klasor": "Gereksiz",
-   "alt": ""
+   "alt": "",
+   "koruma": ""
   }
  },
  {
@@ -464,7 +502,8 @@
    "kural": "REKLAM",
    "neden": "Toplu reklam.",
    "klasor": "Promosyonlar",
-   "alt": ""
+   "alt": "",
+   "koruma": ""
   }
  },
  {
@@ -476,7 +515,8 @@
    "kural": "REKLAM",
    "neden": "Toplu reklam.",
    "klasor": "Promosyonlar",
-   "alt": ""
+   "alt": "",
+   "koruma": ""
   }
  },
  {
@@ -488,7 +528,8 @@
    "kural": "SADE",
    "neden": "Şüpheli bir şey görmedim.",
    "klasor": "Promosyonlar",
-   "alt": ""
+   "alt": "",
+   "koruma": ""
   }
  },
  {
@@ -500,7 +541,8 @@
    "kural": "IS",
    "neden": "Kolay para vaat eden sahte iş ilanı kalıbı.",
    "klasor": "Gereksiz",
-   "alt": ""
+   "alt": "",
+   "koruma": ""
   }
  },
  {
@@ -512,7 +554,8 @@
    "kural": "BAHIS2",
    "neden": "Bonus vaadi var, göndereni tanımıyorum.",
    "klasor": "Gereksiz",
-   "alt": ""
+   "alt": "",
+   "koruma": ""
   }
  },
  {
@@ -524,7 +567,8 @@
    "kural": "SLOT",
    "neden": "Slot oyunu reklamı.",
    "klasor": "Gereksiz",
-   "alt": ""
+   "alt": "",
+   "koruma": ""
   }
  },
  {
@@ -536,7 +580,8 @@
    "kural": "HUKUK",
    "neden": "Sahte hukuk bürosu kalıbı: dosya, süre baskısı ve “hemen ara”. Gerçek dosyan varsa e-Devlet ve UYAP’ta görünür.",
    "klasor": "Gereksiz",
-   "alt": ""
+   "alt": "",
+   "koruma": ""
   }
  },
  {
@@ -548,7 +593,8 @@
    "kural": "REKLAM",
    "neden": "Toplu reklam.",
    "klasor": "Promosyonlar",
-   "alt": ""
+   "alt": "",
+   "koruma": ""
   }
  },
  {
@@ -558,10 +604,11 @@
   "ayar": "{\"gecenler\":[\"0850 111 22 33\"]}",
   "beklenen": {
    "karar": "gecer",
-   "kural": "REKLAM",
+   "kural": "BENIMGEC",
    "neden": "Bu göndereni sen geçenler listesine ekledin.",
    "klasor": "Mesajlar",
-   "alt": ""
+   "alt": "",
+   "koruma": ""
   }
  },
  {
@@ -574,7 +621,8 @@
    "kural": "KOD",
    "neden": "Doğrulama kodu, hep geçer.",
    "klasor": "İşlemler",
-   "alt": ""
+   "alt": "",
+   "koruma": "kod"
   }
  },
  {
@@ -587,7 +635,2150 @@
    "kural": "REKLAM",
    "neden": "Toplu reklam.",
    "klasor": "Mesajlar",
-   "alt": ""
+   "alt": "",
+   "koruma": ""
+  }
+ },
+ {
+  "gonderen": "ODEABANK",
+  "metin": "4417 ile biten kartınızdan NESINE.COM işyerinde 100,00 TL harcama yapılmıştır.",
+  "tur": "gercek",
+  "alan": "banka",
+  "beklenen": {
+   "karar": "emin",
+   "kural": "LINK",
+   "neden": "Linki tanımıyorum: nesine.com. Açmadan önce göndereni doğrula.",
+   "klasor": "Mesajlar",
+   "alt": "",
+   "koruma": "banka"
+  }
+ },
+ {
+  "gonderen": "",
+  "metin": "5521 ile biten kartınızla BILYONER iddaa işleminde 50,00 TL harcama yapıldı. İşlem size ait değilse bankanızı arayın.",
+  "tur": "gercek",
+  "alan": "banka",
+  "beklenen": {
+   "karar": "emin",
+   "kural": "KORUMA",
+   "neden": "Gerçek bir banka işlemi mesajına benziyor, o yüzden ısırmadım. Şüphen varsa kurumu kendin ara.",
+   "klasor": "Mesajlar",
+   "alt": "",
+   "koruma": "banka"
+  }
+ },
+ {
+  "gonderen": "PAPARA",
+  "metin": "Hesabınıza Ahmet Y. tarafından 750,00 TL gönderildi. Bakiyeniz: 1.120,45 TL",
+  "tur": "gercek",
+  "alan": "banka",
+  "beklenen": {
+   "karar": "gecer",
+   "kural": "SADE",
+   "neden": "Şüpheli bir şey görmedim.",
+   "klasor": "İşlemler",
+   "alt": "Finans",
+   "koruma": "banka"
+  }
+ },
+ {
+  "gonderen": "TOSLA",
+  "metin": "Kartınla 45,90 TL harcama yaptın. Kalan bakiyen 312,10 TL.",
+  "tur": "gercek",
+  "alan": "banka",
+  "beklenen": {
+   "karar": "gecer",
+   "kural": "SADE",
+   "neden": "Şüpheli bir şey görmedim.",
+   "klasor": "İşlemler",
+   "alt": "Finans",
+   "koruma": ""
+  }
+ },
+ {
+  "gonderen": "VAKIFKATILIM",
+  "metin": "TR12 **** 9087 nolu hesabınızdan 3.000,00 TL havale çıkışı gerçekleşmiştir.",
+  "tur": "gercek",
+  "alan": "banka",
+  "beklenen": {
+   "karar": "gecer",
+   "kural": "SADE",
+   "neden": "Şüpheli bir şey görmedim.",
+   "klasor": "İşlemler",
+   "alt": "Finans",
+   "koruma": "banka"
+  }
+ },
+ {
+  "gonderen": "ALBARAKA",
+  "metin": "Kartınız bloke edilmiştir. Şubemizden ya da mobil uygulamadan işlem yapabilirsiniz.",
+  "tur": "gercek",
+  "alan": "banka",
+  "beklenen": {
+   "karar": "gecer",
+   "kural": "SADE",
+   "neden": "Şüpheli bir şey görmedim.",
+   "klasor": "Mesajlar",
+   "alt": "",
+   "koruma": ""
+  }
+ },
+ {
+  "gonderen": "SEKERBANK",
+  "metin": "İhtiyaç kredinizin 3. taksidi 05.01.2027 tarihinde hesabınızdan tahsil edilecektir. Hesabınızda yeterli bakiye bulundurunuz.",
+  "tur": "gercek",
+  "alan": "banka",
+  "beklenen": {
+   "karar": "gecer",
+   "kural": "TANIDIK",
+   "neden": "Şekerbank adı geçiyor, şüpheli bir şey yok.",
+   "klasor": "İşlemler",
+   "alt": "Finans",
+   "koruma": ""
+  }
+ },
+ {
+  "gonderen": "GARANTIBBVA",
+  "metin": "Şifreniz 3 kez hatalı girildiği için kartınız kapatılmıştır. Yeni şifre için ATM veya mobil şubeyi kullanın.",
+  "tur": "gercek",
+  "alan": "banka",
+  "beklenen": {
+   "karar": "gecer",
+   "kural": "TANIDIK",
+   "neden": "Garanti BBVA adı geçiyor, şüpheli bir şey yok.",
+   "klasor": "İşlemler",
+   "alt": "Finans",
+   "koruma": ""
+  }
+ },
+ {
+  "gonderen": "MIDAS",
+  "metin": "1.000 USD tutarındaki bakiye transferiniz hesabınıza geçmiştir.",
+  "tur": "gercek",
+  "alan": "banka",
+  "beklenen": {
+   "karar": "gecer",
+   "kural": "SADE",
+   "neden": "Şüpheli bir şey görmedim.",
+   "klasor": "İşlemler",
+   "alt": "Finans",
+   "koruma": ""
+  }
+ },
+ {
+  "gonderen": "",
+  "metin": "9034 ile biten kartınıza 250,00 TL iade yapılmıştır. İade tutarı ekstrenize yansıyacaktır.",
+  "tur": "gercek",
+  "alan": "banka",
+  "beklenen": {
+   "karar": "gecer",
+   "kural": "SADE",
+   "neden": "Şüpheli bir şey görmedim.",
+   "klasor": "İşlemler",
+   "alt": "Finans",
+   "koruma": "banka"
+  }
+ },
+ {
+  "gonderen": "HAYATFINANS",
+  "metin": "Kredi başvurunuz için eksik belgeniz bulunmaktadır. Belgelerinizi mobil uygulamadan yükleyebilirsiniz.",
+  "tur": "gercek",
+  "alan": "banka",
+  "beklenen": {
+   "karar": "gecer",
+   "kural": "SADE",
+   "neden": "Şüpheli bir şey görmedim.",
+   "klasor": "Mesajlar",
+   "alt": "",
+   "koruma": ""
+  }
+ },
+ {
+  "gonderen": "ISBANK",
+  "metin": "Maximum Mil puanlarınız 31.12.2026 tarihinde silinecektir. Kalan puan: 1.240",
+  "tur": "gercek",
+  "alan": "banka",
+  "beklenen": {
+   "karar": "gecer",
+   "kural": "TANIDIK",
+   "neden": "İş Bankası adı geçiyor, şüpheli bir şey yok.",
+   "klasor": "Mesajlar",
+   "alt": "",
+   "koruma": ""
+  }
+ },
+ {
+  "gonderen": "SENDEO",
+  "metin": "8837261945 takip nolu gönderiniz bugün 13:00-15:00 arasında teslim edilecektir.",
+  "tur": "gercek",
+  "alan": "kargo",
+  "beklenen": {
+   "karar": "gecer",
+   "kural": "SADE",
+   "neden": "Şüpheli bir şey görmedim.",
+   "klasor": "İşlemler",
+   "alt": "Siparişler",
+   "koruma": "kargo"
+  }
+ },
+ {
+  "gonderen": "UPS",
+  "metin": "Gönderiniz için adresiniz eksik görünüyor. 1Z999AA10123456784 takip numarası ile 444 0 877 numaralı müşteri hizmetlerimize ulaşabilirsiniz.",
+  "tur": "gercek",
+  "alan": "kargo",
+  "beklenen": {
+   "karar": "gecer",
+   "kural": "SADE",
+   "neden": "Şüpheli bir şey görmedim.",
+   "klasor": "İşlemler",
+   "alt": "Siparişler",
+   "koruma": ""
+  }
+ },
+ {
+  "gonderen": "DHL",
+  "metin": "DHL gönderiniz gümrük işlemindedir. Takip no: 4512398761. Vergi ödemesi teslimatta alınır.",
+  "tur": "gercek",
+  "alan": "kargo",
+  "beklenen": {
+   "karar": "gecer",
+   "kural": "TANIDIK",
+   "neden": "DHL adı geçiyor, şüpheli bir şey yok.",
+   "klasor": "İşlemler",
+   "alt": "Siparişler",
+   "koruma": "kargo"
+  }
+ },
+ {
+  "gonderen": "HOROZ",
+  "metin": "Randevulu teslimatınız 03.01.2027 09:00-12:00 arasındadır. Sipariş no: 77120934",
+  "tur": "gercek",
+  "alan": "kargo",
+  "beklenen": {
+   "karar": "gecer",
+   "kural": "SADE",
+   "neden": "Şüpheli bir şey görmedim.",
+   "klasor": "İşlemler",
+   "alt": "Siparişler",
+   "koruma": "kargo"
+  }
+ },
+ {
+  "gonderen": "",
+  "metin": "Kargonuz teslim alınmadığı için 02.01.2027 tarihinde göndericiye iade edilecektir. Takip no 662013948812. Şubemizden alabilirsiniz.",
+  "tur": "gercek",
+  "alan": "kargo",
+  "beklenen": {
+   "karar": "gecer",
+   "kural": "SADE",
+   "neden": "Şüpheli bir şey görmedim.",
+   "klasor": "İşlemler",
+   "alt": "Siparişler",
+   "koruma": "kargo"
+  }
+ },
+ {
+  "gonderen": "AMAZON",
+  "metin": "Paketiniz teslim edildi. Komşunuz Ayşe Hanım teslim aldı. Sipariş 402-1187263-9923847",
+  "tur": "gercek",
+  "alan": "kargo",
+  "beklenen": {
+   "karar": "gecer",
+   "kural": "SADE",
+   "neden": "Şüpheli bir şey görmedim.",
+   "klasor": "İşlemler",
+   "alt": "Siparişler",
+   "koruma": ""
+  }
+ },
+ {
+  "gonderen": "MIGROS",
+  "metin": "Siparişiniz yola çıktı. Kuryeniz Murat, tahmini 18 dk içinde kapınızda.",
+  "tur": "gercek",
+  "alan": "kargo",
+  "beklenen": {
+   "karar": "gecer",
+   "kural": "SADE",
+   "neden": "Şüpheli bir şey görmedim.",
+   "klasor": "İşlemler",
+   "alt": "Siparişler",
+   "koruma": ""
+  }
+ },
+ {
+  "gonderen": "YEMEKSEPETI",
+  "metin": "Siparişin iptal edildi. 184,50 TL iaden 3 iş günü içinde kartına yansıyacak.",
+  "tur": "gercek",
+  "alan": "kargo",
+  "beklenen": {
+   "karar": "gecer",
+   "kural": "SADE",
+   "neden": "Şüpheli bir şey görmedim.",
+   "klasor": "İşlemler",
+   "alt": "Siparişler",
+   "koruma": ""
+  }
+ },
+ {
+  "gonderen": "IKEA",
+  "metin": "15.01.2027 tarihli montaj ve teslimat randevunuz onaylanmıştır. Sipariş no 90331287",
+  "tur": "gercek",
+  "alan": "kargo",
+  "beklenen": {
+   "karar": "gecer",
+   "kural": "SADE",
+   "neden": "Şüpheli bir şey görmedim.",
+   "klasor": "İşlemler",
+   "alt": "Siparişler",
+   "koruma": "randevu"
+  }
+ },
+ {
+  "gonderen": "TEMU",
+  "metin": "Paketiniz TR gümrüğünden geçti, yerel kargo firmasına teslim edildi. Takip no: YT2612345678",
+  "tur": "gercek",
+  "alan": "kargo",
+  "beklenen": {
+   "karar": "gecer",
+   "kural": "SADE",
+   "neden": "Şüpheli bir şey görmedim.",
+   "klasor": "İşlemler",
+   "alt": "Siparişler",
+   "koruma": "kargo"
+  }
+ },
+ {
+  "gonderen": "WhatsApp",
+  "metin": "WhatsApp kodunuz: 482-913. Bu kodu kimseyle paylaşmayın",
+  "tur": "gercek",
+  "alan": "kod",
+  "beklenen": {
+   "karar": "gecer",
+   "kural": "KOD",
+   "neden": "Doğrulama kodu, hep geçer.",
+   "klasor": "Mesajlar",
+   "alt": "",
+   "koruma": "kod"
+  }
+ },
+ {
+  "gonderen": "",
+  "metin": "G-582913 Google doğrulama kodunuz.",
+  "tur": "gercek",
+  "alan": "kod",
+  "beklenen": {
+   "karar": "gecer",
+   "kural": "KOD",
+   "neden": "Doğrulama kodu, hep geçer.",
+   "klasor": "Mesajlar",
+   "alt": "",
+   "koruma": "kod"
+  }
+ },
+ {
+  "gonderen": "NESINE",
+  "metin": "Nesine üyelik onay kodunuz 583920. Kodu kimseyle paylaşmayın.",
+  "tur": "gercek",
+  "alan": "kod",
+  "beklenen": {
+   "karar": "gecer",
+   "kural": "KOD",
+   "neden": "Doğrulama kodu, hep geçer.",
+   "klasor": "Mesajlar",
+   "alt": "",
+   "koruma": "kod"
+  }
+ },
+ {
+  "gonderen": "",
+  "metin": "<#> Instagram kodun: 048 213. Bunu kimseyle paylaşma.",
+  "tur": "gercek",
+  "alan": "kod",
+  "beklenen": {
+   "karar": "gecer",
+   "kural": "KOD",
+   "neden": "Doğrulama kodu, hep geçer.",
+   "klasor": "Mesajlar",
+   "alt": "",
+   "koruma": "kod"
+  }
+ },
+ {
+  "gonderen": "PAPARA",
+  "metin": "Giriş için tek kullanımlık şifren 7712. Papara çalışanları dahil kimseyle paylaşma.",
+  "tur": "gercek",
+  "alan": "kod",
+  "beklenen": {
+   "karar": "gecer",
+   "kural": "KOD",
+   "neden": "Doğrulama kodu, hep geçer.",
+   "klasor": "Mesajlar",
+   "alt": "",
+   "koruma": "kod"
+  }
+ },
+ {
+  "gonderen": "BINANCE",
+  "metin": "[Binance] Doğrulama kodu: 663201. Hesap çekim işlemi için kullanılacaktır. Bu işlemi siz yapmadıysanız hesabınızı dondurun.",
+  "tur": "gercek",
+  "alan": "kod",
+  "beklenen": {
+   "karar": "gecer",
+   "kural": "KOD",
+   "neden": "Doğrulama kodu, hep geçer.",
+   "klasor": "Mesajlar",
+   "alt": "",
+   "koruma": "kod"
+  }
+ },
+ {
+  "gonderen": "AKBANK",
+  "metin": "4.500,00 TL tutarında BETSSON işlemi için 3D Secure şifreniz 552817.",
+  "tur": "gercek",
+  "alan": "kod",
+  "beklenen": {
+   "karar": "gecer",
+   "kural": "KOD",
+   "neden": "Doğrulama kodu, hep geçer.",
+   "klasor": "Mesajlar",
+   "alt": "",
+   "koruma": "kod"
+  }
+ },
+ {
+  "gonderen": "NOTER",
+  "metin": "Noter işleminizin onay kodu 9912. İşlem: araç satış, yevmiye no 33871.",
+  "tur": "gercek",
+  "alan": "kod",
+  "beklenen": {
+   "karar": "gecer",
+   "kural": "KOD",
+   "neden": "Doğrulama kodu, hep geçer.",
+   "klasor": "Mesajlar",
+   "alt": "",
+   "koruma": "kod"
+  }
+ },
+ {
+  "gonderen": "HUKUKBURO",
+  "metin": "Vekaletname işleminiz için doğrulama kodunuz: 440182",
+  "tur": "gercek",
+  "alan": "kod",
+  "beklenen": {
+   "karar": "gecer",
+   "kural": "KOD",
+   "neden": "Doğrulama kodu, hep geçer.",
+   "klasor": "Mesajlar",
+   "alt": "",
+   "koruma": "kod"
+  }
+ },
+ {
+  "gonderen": "STEAM",
+  "metin": "Steam hesabınıza giriş kodunuz: K7F2P",
+  "tur": "gercek",
+  "alan": "kod",
+  "beklenen": {
+   "karar": "gecer",
+   "kural": "KOD",
+   "neden": "Doğrulama kodu, hep geçer.",
+   "klasor": "Mesajlar",
+   "alt": "",
+   "koruma": "kod"
+  }
+ },
+ {
+  "gonderen": "TURKCELL",
+  "metin": "Paketinizdeki 10 GB internetin %80’ini kullandınız. Kalan 2 GB, yenilenme 04.01.2027.",
+  "tur": "gercek",
+  "alan": "operator",
+  "beklenen": {
+   "karar": "gecer",
+   "kural": "TANIDIK",
+   "neden": "Turkcell adı geçiyor, şüpheli bir şey yok.",
+   "klasor": "İşlemler",
+   "alt": "Operatör",
+   "koruma": "operator"
+  }
+ },
+ {
+  "gonderen": "BIMCELL",
+  "metin": "Hattınıza 200 TL yüklenmiştir. Kalan bakiye 214,30 TL.",
+  "tur": "gercek",
+  "alan": "operator",
+  "beklenen": {
+   "karar": "gecer",
+   "kural": "SADE",
+   "neden": "Şüpheli bir şey görmedim.",
+   "klasor": "İşlemler",
+   "alt": "Operatör",
+   "koruma": "operator"
+  }
+ },
+ {
+  "gonderen": "VODAFONE",
+  "metin": "Tarifenizin taahhüdü 31.01.2027 tarihinde sona erecektir. Aksi halde standart tarife uygulanır. Bilgi için 542.",
+  "tur": "gercek",
+  "alan": "operator",
+  "beklenen": {
+   "karar": "gecer",
+   "kural": "TANIDIK",
+   "neden": "Vodafone adı geçiyor, şüpheli bir şey yok.",
+   "klasor": "İşlemler",
+   "alt": "Operatör",
+   "koruma": ""
+  }
+ },
+ {
+  "gonderen": "TEKNOSACELL",
+  "metin": "Borcunuz nedeniyle hattınız 05.01.2027 tarihinde kapatılacaktır. Fatura tutarı 289,00 TL.",
+  "tur": "gercek",
+  "alan": "operator",
+  "beklenen": {
+   "karar": "gecer",
+   "kural": "SADE",
+   "neden": "Şüpheli bir şey görmedim.",
+   "klasor": "İşlemler",
+   "alt": "Operatör",
+   "koruma": ""
+  }
+ },
+ {
+  "gonderen": "TURKNET",
+  "metin": "Bölgenizde altyapı çalışması nedeniyle internet hizmetinizde 02:00-06:00 arasında kesinti yaşanabilir.",
+  "tur": "gercek",
+  "alan": "operator",
+  "beklenen": {
+   "karar": "gecer",
+   "kural": "TANIDIK",
+   "neden": "TurkNet adı geçiyor, şüpheli bir şey yok.",
+   "klasor": "Mesajlar",
+   "alt": "",
+   "koruma": ""
+  }
+ },
+ {
+  "gonderen": "SUPERONLINE",
+  "metin": "Arıza kaydınız oluşturulmuştur. Kayıt no 7781023. Ekibimiz 24 saat içinde sizinle iletişime geçecek.",
+  "tur": "gercek",
+  "alan": "operator",
+  "beklenen": {
+   "karar": "gecer",
+   "kural": "SADE",
+   "neden": "Şüpheli bir şey görmedim.",
+   "klasor": "İşlemler",
+   "alt": "Operatör",
+   "koruma": ""
+  }
+ },
+ {
+  "gonderen": "ENERJISA",
+  "metin": "Elektrik faturanız 612,75 TL. Son ödeme tarihi 09.01.2027. Geç ödemede kesinti yapılabilir.",
+  "tur": "gercek",
+  "alan": "fatura",
+  "beklenen": {
+   "karar": "gecer",
+   "kural": "SADE",
+   "neden": "Şüpheli bir şey görmedim.",
+   "klasor": "İşlemler",
+   "alt": "Finans",
+   "koruma": "fatura"
+  }
+ },
+ {
+  "gonderen": "IGDAS",
+  "metin": "Doğal gaz faturanızın son ödeme günü geçmiştir. Borç: 1.204,60 TL. Ödeme yapılmazsa gazınız kesilecektir.",
+  "tur": "gercek",
+  "alan": "fatura",
+  "beklenen": {
+   "karar": "gecer",
+   "kural": "SADE",
+   "neden": "Şüpheli bir şey görmedim.",
+   "klasor": "İşlemler",
+   "alt": "Finans",
+   "koruma": "fatura"
+  }
+ },
+ {
+  "gonderen": "AYEDAS",
+  "metin": "Ödenmemiş 2 adet faturanız bulunmaktadır. Toplam 1.320,40 TL. Tesisat no 4418820391.",
+  "tur": "gercek",
+  "alan": "fatura",
+  "beklenen": {
+   "karar": "gecer",
+   "kural": "SADE",
+   "neden": "Şüpheli bir şey görmedim.",
+   "klasor": "İşlemler",
+   "alt": "Finans",
+   "koruma": "fatura"
+  }
+ },
+ {
+  "gonderen": "HGS",
+  "metin": "HGS bakiyeniz 35,00 TL altına düşmüştür. Otomatik ödeme talimatınız yoktur, bakiye yükleyiniz.",
+  "tur": "gercek",
+  "alan": "fatura",
+  "beklenen": {
+   "karar": "gecer",
+   "kural": "SADE",
+   "neden": "Şüpheli bir şey görmedim.",
+   "klasor": "İşlemler",
+   "alt": "Finans",
+   "koruma": ""
+  }
+ },
+ {
+  "gonderen": "SITEYONETIM",
+  "metin": "Ocak ayı aidat borcunuz 1.850 TL olup son ödeme tarihi 10.01.2027.",
+  "tur": "gercek",
+  "alan": "fatura",
+  "beklenen": {
+   "karar": "gecer",
+   "kural": "SADE",
+   "neden": "Şüpheli bir şey görmedim.",
+   "klasor": "İşlemler",
+   "alt": "Finans",
+   "koruma": "fatura"
+  }
+ },
+ {
+  "gonderen": "UYAP",
+  "metin": "2026/1182 Esas sayılı dosyanızda duruşma günü 14.01.2027 10:20 olarak belirlenmiştir. Gebze 2. Asliye Hukuk Mahkemesi",
+  "tur": "gercek",
+  "alan": "kamu",
+  "beklenen": {
+   "karar": "emin",
+   "kural": "BORC",
+   "neden": "Göndereni tanımıyorum ve borç, dava gibi bir konu var. Verdiği numarayı arama, kurumu kendin bul.",
+   "klasor": "Mesajlar",
+   "alt": "",
+   "koruma": "kamu"
+  }
+ },
+ {
+  "gonderen": "ADALET",
+  "metin": "2026/4471 sayılı icra dosyanızda işlem yapılmıştır. Ayrıntı için e-Devlet UYAP Vatandaş portalını kullanınız.",
+  "tur": "gercek",
+  "alan": "kamu",
+  "beklenen": {
+   "karar": "emin",
+   "kural": "BORC",
+   "neden": "Göndereni tanımıyorum ve borç, dava gibi bir konu var. Verdiği numarayı arama, kurumu kendin bul.",
+   "klasor": "Mesajlar",
+   "alt": "",
+   "koruma": "kamu"
+  }
+ },
+ {
+  "gonderen": "GIB",
+  "metin": "Motorlu taşıtlar vergisi 1. taksit son ödeme tarihi 31.01.2027. gib.gov.tr",
+  "tur": "gercek",
+  "alan": "kamu",
+  "beklenen": {
+   "karar": "gecer",
+   "kural": "TANIDIK",
+   "neden": "Gelir İdaresi ve link kendi sitesi.",
+   "klasor": "İşlemler",
+   "alt": "Finans",
+   "koruma": "kamu"
+  }
+ },
+ {
+  "gonderen": "SGK",
+  "metin": "İşe giriş bildirgeniz 28.12.2026 tarihinde Şirket A.Ş. tarafından verilmiştir.",
+  "tur": "gercek",
+  "alan": "kamu",
+  "beklenen": {
+   "karar": "gecer",
+   "kural": "SADE",
+   "neden": "Şüpheli bir şey görmedim.",
+   "klasor": "Mesajlar",
+   "alt": "",
+   "koruma": "kamu"
+  }
+ },
+ {
+  "gonderen": "EGM",
+  "metin": "34 ABC 123 plakalı aracınıza 22.12.2026 tarihinde trafik idari para cezası düzenlenmiştir. Tutar 1.506 TL. Sorgulama e-Devlet üzerinden yapılabilir.",
+  "tur": "gercek",
+  "alan": "kamu",
+  "beklenen": {
+   "karar": "gecer",
+   "kural": "TANIDIK",
+   "neden": "e-Devlet adı geçiyor, şüpheli bir şey yok.",
+   "klasor": "İşlemler",
+   "alt": "Kamu",
+   "koruma": "kamu"
+  }
+ },
+ {
+  "gonderen": "NVI",
+  "metin": "Kimlik kartınız basılmıştır, PTT ile adresinize gönderilecektir.",
+  "tur": "gercek",
+  "alan": "kamu",
+  "beklenen": {
+   "karar": "gecer",
+   "kural": "TANIDIK",
+   "neden": "PTT adı geçiyor, şüpheli bir şey yok.",
+   "klasor": "İşlemler",
+   "alt": "Finans",
+   "koruma": "kamu"
+  }
+ },
+ {
+  "gonderen": "AFAD",
+  "metin": "AFAD: Kocaeli için kuvvetli fırtına uyarısı. 30.12.2026 06:00-18:00 arası tedbirli olunuz.",
+  "tur": "gercek",
+  "alan": "kamu",
+  "beklenen": {
+   "karar": "gecer",
+   "kural": "SADE",
+   "neden": "Şüpheli bir şey görmedim.",
+   "klasor": "İşlemler",
+   "alt": "Kamu",
+   "koruma": "kamu"
+  }
+ },
+ {
+  "gonderen": "GEBZEBLD",
+  "metin": "Emlak vergisi 2. taksit ödemenizi 30.11.2026 tarihine kadar yapmanız gerekir. Gecikme halinde faiz uygulanır.",
+  "tur": "gercek",
+  "alan": "kamu",
+  "beklenen": {
+   "karar": "gecer",
+   "kural": "SADE",
+   "neden": "Şüpheli bir şey görmedim.",
+   "klasor": "Mesajlar",
+   "alt": "",
+   "koruma": ""
+  }
+ },
+ {
+  "gonderen": "",
+  "metin": "PTT: Adınıza tebligat bulunmaktadır. Barkod 2780012345678. Mahalle muhtarlığından ya da PTT şubesinden teslim alabilirsiniz.",
+  "tur": "gercek",
+  "alan": "kamu",
+  "beklenen": {
+   "karar": "emin",
+   "kural": "HUKUK2",
+   "neden": "Hukuki bir konudan söz ediyor, göndereni tanımıyorum. Numarayı arama, e-Devlet ya da UYAP’tan bak.",
+   "klasor": "Mesajlar",
+   "alt": "",
+   "koruma": "kargo"
+  }
+ },
+ {
+  "gonderen": "ACIBADEM",
+  "metin": "Sayın Kerem Bey, 04.01.2027 14:30 Kardiyoloji randevunuzu hatırlatırız.",
+  "tur": "gercek",
+  "alan": "randevu",
+  "beklenen": {
+   "karar": "gecer",
+   "kural": "SADE",
+   "neden": "Şüpheli bir şey görmedim.",
+   "klasor": "İşlemler",
+   "alt": "Hatırlatmalar",
+   "koruma": "randevu"
+  }
+ },
+ {
+  "gonderen": "MEDICALPARK",
+  "metin": "Acil servis tahlil sonuçlarınız hazır. Doktorunuzla iletişime geçiniz.",
+  "tur": "gercek",
+  "alan": "randevu",
+  "beklenen": {
+   "karar": "gecer",
+   "kural": "SADE",
+   "neden": "Şüpheli bir şey görmedim.",
+   "klasor": "Mesajlar",
+   "alt": "",
+   "koruma": "randevu"
+  }
+ },
+ {
+  "gonderen": "DISKLINIGI",
+  "metin": "Yarın 11:00 diş randevunuz var. Gelemeyecekseniz lütfen arayın 0262 000 00 00",
+  "tur": "gercek",
+  "alan": "randevu",
+  "beklenen": {
+   "karar": "gecer",
+   "kural": "SADE",
+   "neden": "Şüpheli bir şey görmedim.",
+   "klasor": "İşlemler",
+   "alt": "Hatırlatmalar",
+   "koruma": "randevu"
+  }
+ },
+ {
+  "gonderen": "PEGASUS",
+  "metin": "PNR ABC123 uçuşunuzun kalkış saati 18:40 olarak değişmiştir.",
+  "tur": "gercek",
+  "alan": "randevu",
+  "beklenen": {
+   "karar": "gecer",
+   "kural": "TANIDIK",
+   "neden": "Pegasus adı geçiyor, şüpheli bir şey yok.",
+   "klasor": "İşlemler",
+   "alt": "Hatırlatmalar",
+   "koruma": "randevu"
+  }
+ },
+ {
+  "gonderen": "TCDD",
+  "metin": "31.12.2026 08:10 Gebze-Ankara YHT biletiniz. Vagon 3 koltuk 12A. PNR 8K2LQ1",
+  "tur": "gercek",
+  "alan": "randevu",
+  "beklenen": {
+   "karar": "gecer",
+   "kural": "SADE",
+   "neden": "Şüpheli bir şey görmedim.",
+   "klasor": "İşlemler",
+   "alt": "Hatırlatmalar",
+   "koruma": "randevu"
+  }
+ },
+ {
+  "gonderen": "ECZANE",
+  "metin": "Reçeteniz hazır, ilacınızı bugün 19:00’a kadar teslim alabilirsiniz.",
+  "tur": "gercek",
+  "alan": "randevu",
+  "beklenen": {
+   "karar": "gecer",
+   "kural": "SADE",
+   "neden": "Şüpheli bir şey görmedim.",
+   "klasor": "Mesajlar",
+   "alt": "",
+   "koruma": "randevu"
+  }
+ },
+ {
+  "gonderen": "NOTER",
+  "metin": "Noter randevunuz 05.01.2027 saat 10:00. Getirilecek belgeler: kimlik, ruhsat, vekaletname.",
+  "tur": "gercek",
+  "alan": "randevu",
+  "beklenen": {
+   "karar": "gecer",
+   "kural": "SADE",
+   "neden": "Şüpheli bir şey görmedim.",
+   "klasor": "İşlemler",
+   "alt": "Hatırlatmalar",
+   "koruma": "randevu"
+  }
+ },
+ {
+  "gonderen": "ARACMUAYENE",
+  "metin": "34 ABC 123 plakalı aracınızın muayene süresi 15.01.2027 tarihinde sona eriyor.",
+  "tur": "gercek",
+  "alan": "randevu",
+  "beklenen": {
+   "karar": "gecer",
+   "kural": "SADE",
+   "neden": "Şüpheli bir şey görmedim.",
+   "klasor": "İşlemler",
+   "alt": "Hatırlatmalar",
+   "koruma": "randevu"
+  }
+ },
+ {
+  "gonderen": "LABORATUVAR",
+  "metin": "Kan tahlil sonuçlarınız çıktı. Protokol no 88120345. Sonuçlar hastane uygulamasında.",
+  "tur": "gercek",
+  "alan": "randevu",
+  "beklenen": {
+   "karar": "gecer",
+   "kural": "SADE",
+   "neden": "Şüpheli bir şey görmedim.",
+   "klasor": "İşlemler",
+   "alt": "Hatırlatmalar",
+   "koruma": "randevu"
+  }
+ },
+ {
+  "gonderen": "CEPTETEB",
+  "metin": "Sn. Kerem Ş., 7781 ile biten kartınızla 320,00 TL temassız işlem yapıldı.",
+  "tur": "gercek",
+  "alan": "banka",
+  "beklenen": {
+   "karar": "gecer",
+   "kural": "SADE",
+   "neden": "Şüpheli bir şey görmedim.",
+   "klasor": "İşlemler",
+   "alt": "Finans",
+   "koruma": "banka"
+  }
+ },
+ {
+  "gonderen": "",
+  "metin": "Vadesiz hesabınızdan 1.500,00 TL otomatik ödeme talimatınızla tahsil edilmiştir. Kalan bakiye: 220,10 TL",
+  "tur": "gercek",
+  "alan": "banka",
+  "beklenen": {
+   "karar": "gecer",
+   "kural": "SADE",
+   "neden": "Şüpheli bir şey görmedim.",
+   "klasor": "İşlemler",
+   "alt": "Finans",
+   "koruma": "banka"
+  }
+ },
+ {
+  "gonderen": "ININAL",
+  "metin": "Kartına 500 TL yüklendi, iyi harcamalar!",
+  "tur": "gercek",
+  "alan": "banka",
+  "beklenen": {
+   "karar": "gecer",
+   "kural": "SADE",
+   "neden": "Şüpheli bir şey görmedim.",
+   "klasor": "İşlemler",
+   "alt": "Finans",
+   "koruma": ""
+  }
+ },
+ {
+  "gonderen": "PARAM",
+  "metin": "ParamKart şifren başarıyla değiştirildi. Bu işlemi sen yapmadıysan hemen bizi ara.",
+  "tur": "gercek",
+  "alan": "banka",
+  "beklenen": {
+   "karar": "gecer",
+   "kural": "SADE",
+   "neden": "Şüpheli bir şey görmedim.",
+   "klasor": "Mesajlar",
+   "alt": "",
+   "koruma": ""
+  }
+ },
+ {
+  "gonderen": "ANADOLUBANK",
+  "metin": "Çek hesabınıza ait 0012345 nolu çek 30.12.2026 tarihinde takasa sunulmuştur.",
+  "tur": "gercek",
+  "alan": "banka",
+  "beklenen": {
+   "karar": "gecer",
+   "kural": "TANIDIK",
+   "neden": "Anadolubank adı geçiyor, şüpheli bir şey yok.",
+   "klasor": "İşlemler",
+   "alt": "Finans",
+   "koruma": ""
+  }
+ },
+ {
+  "gonderen": "",
+  "metin": "2210 ile biten kartınızın MISLI.COM canlı bahis ödemesi 200,00 TL, provizyon alınmıştır.",
+  "tur": "gercek",
+  "alan": "banka",
+  "beklenen": {
+   "karar": "emin",
+   "kural": "KORUMA",
+   "neden": "Gerçek bir banka işlemi mesajına benziyor, o yüzden ısırmadım. Şüphen varsa kurumu kendin ara.",
+   "klasor": "Mesajlar",
+   "alt": "",
+   "koruma": "banka"
+  }
+ },
+ {
+  "gonderen": "KREDIKAYIT",
+  "metin": "Findeks: Kredi notunuz güncellendi. Yeni risk raporunuz hazır.",
+  "tur": "gercek",
+  "alan": "banka",
+  "beklenen": {
+   "karar": "gecer",
+   "kural": "SADE",
+   "neden": "Şüpheli bir şey görmedim.",
+   "klasor": "Mesajlar",
+   "alt": "",
+   "koruma": ""
+  }
+ },
+ {
+  "gonderen": "HALKBANK",
+  "metin": "Kredi kartı borcunuzun son ödeme tarihi geçmiştir. Gecikme faizi işlememesi için ödemenizi yapınız.",
+  "tur": "gercek",
+  "alan": "banka",
+  "beklenen": {
+   "karar": "gecer",
+   "kural": "TANIDIK",
+   "neden": "Halkbank adı geçiyor, şüpheli bir şey yok.",
+   "klasor": "İşlemler",
+   "alt": "Finans",
+   "koruma": ""
+  }
+ },
+ {
+  "gonderen": "SURATKARGO",
+  "metin": "Kargonuz adreste bulunamadığınız için teslim edilememiştir. Gebze şubemizden 3 gün içinde alabilirsiniz.",
+  "tur": "gercek",
+  "alan": "kargo",
+  "beklenen": {
+   "karar": "gecer",
+   "kural": "TANIDIK",
+   "neden": "Sürat Kargo adı geçiyor, şüpheli bir şey yok.",
+   "klasor": "İşlemler",
+   "alt": "Siparişler",
+   "koruma": ""
+  }
+ },
+ {
+  "gonderen": "",
+  "metin": "Kuryeniz 10 dakika içinde adresinizde. Teslimat kodunu kuryeye söyleyin: 4471",
+  "tur": "gercek",
+  "alan": "kargo",
+  "beklenen": {
+   "karar": "gecer",
+   "kural": "KOD",
+   "neden": "Doğrulama kodu, hep geçer.",
+   "klasor": "Mesajlar",
+   "alt": "",
+   "koruma": "kod"
+  }
+ },
+ {
+  "gonderen": "N11",
+  "metin": "Siparişiniz satıcı tarafından kargoya verildi. Kargo takip 7330012984512",
+  "tur": "gercek",
+  "alan": "kargo",
+  "beklenen": {
+   "karar": "gecer",
+   "kural": "SADE",
+   "neden": "Şüpheli bir şey görmedim.",
+   "klasor": "İşlemler",
+   "alt": "Siparişler",
+   "koruma": "kargo"
+  }
+ },
+ {
+  "gonderen": "CICEKSEPETI",
+  "metin": "Çiçeğiniz alıcısına teslim edildi. Teslim alan: Zeynep Hanım",
+  "tur": "gercek",
+  "alan": "kargo",
+  "beklenen": {
+   "karar": "gecer",
+   "kural": "SADE",
+   "neden": "Şüpheli bir şey görmedim.",
+   "klasor": "Mesajlar",
+   "alt": "",
+   "koruma": ""
+  }
+ },
+ {
+  "gonderen": "ARAS KARGO",
+  "metin": "6620139488 nolu kargonuzun iade süresi 04.01.2027 tarihinde dolacaktır.",
+  "tur": "gercek",
+  "alan": "kargo",
+  "beklenen": {
+   "karar": "gecer",
+   "kural": "TANIDIK",
+   "neden": "Aras Kargo adı geçiyor, şüpheli bir şey yok.",
+   "klasor": "İşlemler",
+   "alt": "Siparişler",
+   "koruma": ""
+  }
+ },
+ {
+  "gonderen": "FEDEX",
+  "metin": "FedEx: 7712 3345 9981 numaralı gönderiniz için gümrük beyanı gerekiyor. Bilgi 444 0 505",
+  "tur": "gercek",
+  "alan": "kargo",
+  "beklenen": {
+   "karar": "gecer",
+   "kural": "SADE",
+   "neden": "Şüpheli bir şey görmedim.",
+   "klasor": "İşlemler",
+   "alt": "Siparişler",
+   "koruma": ""
+  }
+ },
+ {
+  "gonderen": "LCWAIKIKI",
+  "metin": "İade kargonuz depomuza ulaştı. 429,99 TL iadeniz 7 gün içinde kartınıza yapılacaktır.",
+  "tur": "gercek",
+  "alan": "kargo",
+  "beklenen": {
+   "karar": "gecer",
+   "kural": "SADE",
+   "neden": "Şüpheli bir şey görmedim.",
+   "klasor": "İşlemler",
+   "alt": "Siparişler",
+   "koruma": ""
+  }
+ },
+ {
+  "gonderen": "TRENDYOLGO",
+  "metin": "Market siparişin hazırlanıyor. Eksik ürün: Süt 1L. Ücreti iade edilecek.",
+  "tur": "gercek",
+  "alan": "kargo",
+  "beklenen": {
+   "karar": "gecer",
+   "kural": "TANIDIK",
+   "neden": "Trendyol adı geçiyor, şüpheli bir şey yok.",
+   "klasor": "İşlemler",
+   "alt": "Siparişler",
+   "koruma": ""
+  }
+ },
+ {
+  "gonderen": "",
+  "metin": "Telegram code: 58213. Do not give this code to anyone",
+  "tur": "gercek",
+  "alan": "kod",
+  "beklenen": {
+   "karar": "gecer",
+   "kural": "SADE",
+   "neden": "Şüpheli bir şey görmedim.",
+   "klasor": "Mesajlar",
+   "alt": "",
+   "koruma": ""
+  }
+ },
+ {
+  "gonderen": "MISLI",
+  "metin": "Misli.com üyelik doğrulama kodu 771203",
+  "tur": "gercek",
+  "alan": "kod",
+  "beklenen": {
+   "karar": "emin",
+   "kural": "LINK",
+   "neden": "Linki tanımıyorum: misli.com. Açmadan önce göndereni doğrula.",
+   "klasor": "Mesajlar",
+   "alt": "",
+   "koruma": ""
+  }
+ },
+ {
+  "gonderen": "ZIRAATBANK",
+  "metin": "İnternet şubesi girişi için SMS şifreniz: 90 41 22",
+  "tur": "gercek",
+  "alan": "kod",
+  "beklenen": {
+   "karar": "gecer",
+   "kural": "TANIDIK",
+   "neden": "Ziraat adı geçiyor, şüpheli bir şey yok.",
+   "klasor": "Mesajlar",
+   "alt": "",
+   "koruma": ""
+  }
+ },
+ {
+  "gonderen": "APPLE",
+  "metin": "Apple Kimliği Kodunuz: 338104. Kodu kimseyle paylaşmayın.",
+  "tur": "gercek",
+  "alan": "kod",
+  "beklenen": {
+   "karar": "gecer",
+   "kural": "KOD",
+   "neden": "Doğrulama kodu, hep geçer.",
+   "klasor": "Mesajlar",
+   "alt": "",
+   "koruma": "kod"
+  }
+ },
+ {
+  "gonderen": "ICRAPRO",
+  "metin": "İcra Pro giriş kodunuz: 118822",
+  "tur": "gercek",
+  "alan": "kod",
+  "beklenen": {
+   "karar": "gecer",
+   "kural": "KOD",
+   "neden": "Doğrulama kodu, hep geçer.",
+   "klasor": "Mesajlar",
+   "alt": "",
+   "koruma": "kod"
+  }
+ },
+ {
+  "gonderen": "",
+  "metin": "Uber kodunuz: 4471. Bu kodu asla paylaşmayın.",
+  "tur": "gercek",
+  "alan": "kod",
+  "beklenen": {
+   "karar": "gecer",
+   "kural": "KOD",
+   "neden": "Doğrulama kodu, hep geçer.",
+   "klasor": "Mesajlar",
+   "alt": "",
+   "koruma": "kod"
+  }
+ },
+ {
+  "gonderen": "E-IMZA",
+  "metin": "E-imza PIN kodunuz 662817 olarak belirlenmiştir",
+  "tur": "gercek",
+  "alan": "kod",
+  "beklenen": {
+   "karar": "gecer",
+   "kural": "KOD",
+   "neden": "Doğrulama kodu, hep geçer.",
+   "klasor": "Mesajlar",
+   "alt": "",
+   "koruma": "kod"
+  }
+ },
+ {
+  "gonderen": "TURKTELEKOM",
+  "metin": "Faturasız hattınızın kullanım süresi 10.01.2027 tarihinde dolacaktır. Yükleme yapmazsanız hattınız kapatılır.",
+  "tur": "gercek",
+  "alan": "operator",
+  "beklenen": {
+   "karar": "gecer",
+   "kural": "TANIDIK",
+   "neden": "Türk Telekom adı geçiyor, şüpheli bir şey yok.",
+   "klasor": "İşlemler",
+   "alt": "Operatör",
+   "koruma": ""
+  }
+ },
+ {
+  "gonderen": "VODAFONE",
+  "metin": "Yurt dışı paketiniz tanımlandı. 5 GB / 7 gün. İyi yolculuklar.",
+  "tur": "gercek",
+  "alan": "operator",
+  "beklenen": {
+   "karar": "gecer",
+   "kural": "TANIDIK",
+   "neden": "Vodafone adı geçiyor, şüpheli bir şey yok.",
+   "klasor": "İşlemler",
+   "alt": "Operatör",
+   "koruma": ""
+  }
+ },
+ {
+  "gonderen": "TURKCELL",
+  "metin": "Numara taşıma talebiniz alınmıştır. Bu talebi siz yapmadıysanız 532’yi arayın.",
+  "tur": "gercek",
+  "alan": "operator",
+  "beklenen": {
+   "karar": "gecer",
+   "kural": "TANIDIK",
+   "neden": "Turkcell adı geçiyor, şüpheli bir şey yok.",
+   "klasor": "Mesajlar",
+   "alt": "",
+   "koruma": ""
+  }
+ },
+ {
+  "gonderen": "KABLONET",
+  "metin": "Modem iade edilmediği için 750 TL cihaz bedeli faturanıza yansıtılacaktır.",
+  "tur": "gercek",
+  "alan": "operator",
+  "beklenen": {
+   "karar": "gecer",
+   "kural": "SADE",
+   "neden": "Şüpheli bir şey görmedim.",
+   "klasor": "İşlemler",
+   "alt": "Finans",
+   "koruma": ""
+  }
+ },
+ {
+  "gonderen": "CKENERJI",
+  "metin": "Sayacınız okunmuştur. Fatura tutarı 845,20 TL, tesisat 10023948.",
+  "tur": "gercek",
+  "alan": "fatura",
+  "beklenen": {
+   "karar": "gecer",
+   "kural": "SADE",
+   "neden": "Şüpheli bir şey görmedim.",
+   "klasor": "Mesajlar",
+   "alt": "",
+   "koruma": "fatura"
+  }
+ },
+ {
+  "gonderen": "ISU",
+  "metin": "Borcunuzdan dolayı su kesintisi uygulanacaktır. Abone no 5521983. Son gün 02.01.2027",
+  "tur": "gercek",
+  "alan": "fatura",
+  "beklenen": {
+   "karar": "gecer",
+   "kural": "SADE",
+   "neden": "Şüpheli bir şey görmedim.",
+   "klasor": "Mesajlar",
+   "alt": "",
+   "koruma": ""
+  }
+ },
+ {
+  "gonderen": "OKULAILE",
+  "metin": "Servis ücreti Ocak ayı ödemesi 3.200 TL. Son ödeme 05.01.2027",
+  "tur": "gercek",
+  "alan": "fatura",
+  "beklenen": {
+   "karar": "gecer",
+   "kural": "SADE",
+   "neden": "Şüpheli bir şey görmedim.",
+   "klasor": "İşlemler",
+   "alt": "Finans",
+   "koruma": ""
+  }
+ },
+ {
+  "gonderen": "UYAP",
+  "metin": "Taraf olduğunuz 2026/774 sayılı dava dosyasına yeni evrak eklenmiştir.",
+  "tur": "gercek",
+  "alan": "kamu",
+  "beklenen": {
+   "karar": "emin",
+   "kural": "BORC",
+   "neden": "Göndereni tanımıyorum ve borç, dava gibi bir konu var. Verdiği numarayı arama, kurumu kendin bul.",
+   "klasor": "Mesajlar",
+   "alt": "",
+   "koruma": "kamu"
+  }
+ },
+ {
+  "gonderen": "ICISLERI",
+  "metin": "Araç tescil işleminiz tamamlanmıştır. Ruhsatınız PTT ile gönderilecektir.",
+  "tur": "gercek",
+  "alan": "kamu",
+  "beklenen": {
+   "karar": "gecer",
+   "kural": "TANIDIK",
+   "neden": "PTT adı geçiyor, şüpheli bir şey yok.",
+   "klasor": "Mesajlar",
+   "alt": "",
+   "koruma": ""
+  }
+ },
+ {
+  "gonderen": "ISKUR",
+  "metin": "İşsizlik ödeneği başvurunuz onaylandı. Ödemeniz 05.01.2027 tarihinde PTT şubelerinden alınabilir.",
+  "tur": "gercek",
+  "alan": "kamu",
+  "beklenen": {
+   "karar": "gecer",
+   "kural": "TANIDIK",
+   "neden": "PTT adı geçiyor, şüpheli bir şey yok.",
+   "klasor": "Mesajlar",
+   "alt": "",
+   "koruma": ""
+  }
+ },
+ {
+  "gonderen": "VERGI",
+  "metin": "Vergi levhanız onaylanmıştır. Ödenmemiş 1 adet borcunuz vardır, ivd.gib.gov.tr",
+  "tur": "gercek",
+  "alan": "kamu",
+  "beklenen": {
+   "karar": "gecer",
+   "kural": "TANIDIK",
+   "neden": "Gelir İdaresi ve link kendi sitesi.",
+   "klasor": "İşlemler",
+   "alt": "Kamu",
+   "koruma": ""
+  }
+ },
+ {
+  "gonderen": "NUFUS",
+  "metin": "Pasaportunuz hazırlanmıştır. PTT kargo ile adresinize teslim edilecektir.",
+  "tur": "gercek",
+  "alan": "kamu",
+  "beklenen": {
+   "karar": "gecer",
+   "kural": "TANIDIK",
+   "neden": "PTT adı geçiyor, şüpheli bir şey yok.",
+   "klasor": "İşlemler",
+   "alt": "Siparişler",
+   "koruma": ""
+  }
+ },
+ {
+  "gonderen": "ADLIYE",
+  "metin": "Tanık olarak 12.01.2027 09:30’da Gebze 3. Asliye Ceza Mahkemesinde hazır bulunmanız gerekir. 2025/318 E.",
+  "tur": "gercek",
+  "alan": "kamu",
+  "beklenen": {
+   "karar": "emin",
+   "kural": "BORC",
+   "neden": "Göndereni tanımıyorum ve borç, dava gibi bir konu var. Verdiği numarayı arama, kurumu kendin bul.",
+   "klasor": "Mesajlar",
+   "alt": "",
+   "koruma": ""
+  }
+ },
+ {
+  "gonderen": "GOZHASTANESI",
+  "metin": "Yarınki göz muayene randevunuz 15:45. Lütfen yanınızda kimlik bulundurun.",
+  "tur": "gercek",
+  "alan": "randevu",
+  "beklenen": {
+   "karar": "gecer",
+   "kural": "SADE",
+   "neden": "Şüpheli bir şey görmedim.",
+   "klasor": "İşlemler",
+   "alt": "Hatırlatmalar",
+   "koruma": "randevu"
+  }
+ },
+ {
+  "gonderen": "THY",
+  "metin": "TK2412 İstanbul-Antalya seferiniz iptal edilmiştir. Bilet iadesi için çağrı merkezimizi arayın 444 0 849.",
+  "tur": "gercek",
+  "alan": "randevu",
+  "beklenen": {
+   "karar": "gecer",
+   "kural": "TANIDIK",
+   "neden": "THY adı geçiyor, şüpheli bir şey yok.",
+   "klasor": "İşlemler",
+   "alt": "Hatırlatmalar",
+   "koruma": ""
+  }
+ },
+ {
+  "gonderen": "ECZANE",
+  "metin": "İlacınız geldi, raporlu ilaç bitiş tarihi 12.01.2027.",
+  "tur": "gercek",
+  "alan": "randevu",
+  "beklenen": {
+   "karar": "gecer",
+   "kural": "SADE",
+   "neden": "Şüpheli bir şey görmedim.",
+   "klasor": "Mesajlar",
+   "alt": "",
+   "koruma": ""
+  }
+ },
+ {
+  "gonderen": "VETERINER",
+  "metin": "Pamuk’un kuduz aşısı günü geldi. Randevu için arayabilirsiniz.",
+  "tur": "gercek",
+  "alan": "randevu",
+  "beklenen": {
+   "karar": "gecer",
+   "kural": "SADE",
+   "neden": "Şüpheli bir şey görmedim.",
+   "klasor": "Mesajlar",
+   "alt": "",
+   "koruma": ""
+  }
+ },
+ {
+  "gonderen": "PTT",
+  "metin": "Kargonuz teslim edilemedi. Takip no 2780012345678. Adresinizi güncelleyin: ptt-teslimat.top",
+  "tur": "sahte",
+  "alan": "kargo",
+  "beklenen": {
+   "karar": "sahte",
+   "kural": "SAHTEADRES",
+   "neden": "Kurum adını taklit eden bir adrese yolluyor: ptt-teslimat.top.",
+   "klasor": "Gereksiz",
+   "alt": "",
+   "koruma": ""
+  }
+ },
+ {
+  "gonderen": "ARASKARGO",
+  "metin": "Gönderiniz için 24,90 TL gümrük ücreti ödenmelidir: https://aras-odeme.shop/tr Takip no 8837261945",
+  "tur": "sahte",
+  "alan": "kargo",
+  "beklenen": {
+   "karar": "sahte",
+   "kural": "SAHTEADRES",
+   "neden": "Acele ettirip güvenilmez bir adrese yolluyor: aras-odeme.shop.",
+   "klasor": "Gereksiz",
+   "alt": "",
+   "koruma": ""
+  }
+ },
+ {
+  "gonderen": "",
+  "metin": "Yurtiçi Kargo: 662013948812 nolu gönderi şubede bekliyor. Bilgilerinizi onaylayın yurtici-onay.click",
+  "tur": "sahte",
+  "alan": "kargo",
+  "beklenen": {
+   "karar": "sahte",
+   "kural": "SAHTEADRES",
+   "neden": "Kurum adını taklit eden bir adrese yolluyor: yurtici-onay.click.",
+   "klasor": "Gereksiz",
+   "alt": "",
+   "koruma": ""
+  }
+ },
+ {
+  "gonderen": "",
+  "metin": "Paketiniz depomuzda. Kapı numarası eksik, 12 saat içinde güncelleyin https://hepsijet-adres.live",
+  "tur": "sahte",
+  "alan": "kargo",
+  "beklenen": {
+   "karar": "sahte",
+   "kural": "ADRES",
+   "neden": "Adresin hatalı deyip bilgi girdirmek istiyor. Kargonu şirketin uygulamasından sorgula.",
+   "klasor": "Gereksiz",
+   "alt": "",
+   "koruma": ""
+  }
+ },
+ {
+  "gonderen": "+44 7911 123456",
+  "metin": "Kargonuzu teslim edemedik. Lütfen kart bilgilerinizi yazın, yeniden dağıtıma çıkaralım.",
+  "tur": "sahte",
+  "alan": "kargo",
+  "beklenen": {
+   "karar": "sahte",
+   "kural": "BILGIISTE",
+   "neden": "Şifre, kod ya da kart bilgisi istiyor. Hiçbir kurum bunu mesajla istemez.",
+   "klasor": "Gereksiz",
+   "alt": "",
+   "koruma": ""
+  }
+ },
+ {
+  "gonderen": "GARANTI",
+  "metin": "1234 ile biten kartınızdan 8.900 TL harcama yapılmıştır. İptal için garanti-iptal.info",
+  "tur": "sahte",
+  "alan": "banka",
+  "beklenen": {
+   "karar": "sahte",
+   "kural": "SAHTEADRES",
+   "neden": "Kurum adını taklit eden bir adrese yolluyor: garanti-iptal.info.",
+   "klasor": "Gereksiz",
+   "alt": "",
+   "koruma": ""
+  }
+ },
+ {
+  "gonderen": "",
+  "metin": "Ziraat Bankası: Hesabınız bloke edilmiştir. Kaldırmak için ziraat-guvenlik.online",
+  "tur": "sahte",
+  "alan": "banka",
+  "beklenen": {
+   "karar": "sahte",
+   "kural": "SAHTEADRES",
+   "neden": "Kurum adını taklit eden bir adrese yolluyor: ziraat-guvenlik.online.",
+   "klasor": "Gereksiz",
+   "alt": "",
+   "koruma": ""
+  }
+ },
+ {
+  "gonderen": "",
+  "metin": "4417 ile biten kartınız askıya alındı. Kart numaranızı ve CVV kodunu gönderin.",
+  "tur": "sahte",
+  "alan": "banka",
+  "beklenen": {
+   "karar": "sahte",
+   "kural": "BILGIISTE",
+   "neden": "Şifre, kod ya da kart bilgisi istiyor. Hiçbir kurum bunu mesajla istemez.",
+   "klasor": "Gereksiz",
+   "alt": "",
+   "koruma": ""
+  }
+ },
+ {
+  "gonderen": "",
+  "metin": "Kart aidatı iadeniz 1.240 TL. Hesabınıza yatması için kart bilgilerinizi iletin.",
+  "tur": "sahte",
+  "alan": "banka",
+  "beklenen": {
+   "karar": "sahte",
+   "kural": "BILGIISTE",
+   "neden": "Şifre, kod ya da kart bilgisi istiyor. Hiçbir kurum bunu mesajla istemez.",
+   "klasor": "Gereksiz",
+   "alt": "",
+   "koruma": ""
+  }
+ },
+ {
+  "gonderen": "",
+  "metin": "Akbank güvenlik: Hesabınızdan 12.500 TL transfer yapılıyor. İptal için gelen şifreyi 0850 000 11 22 numarasına okuyun.",
+  "tur": "sahte",
+  "alan": "banka",
+  "beklenen": {
+   "karar": "sahte",
+   "kural": "BILGIISTE",
+   "neden": "Şifre, kod ya da kart bilgisi istiyor. Hiçbir kurum bunu mesajla istemez.",
+   "klasor": "Gereksiz",
+   "alt": "",
+   "koruma": ""
+  }
+ },
+ {
+  "gonderen": "",
+  "metin": "Hesabınıza giriş yapıldı. İptal için gelen 6 haneli kodu bu numaraya gönderin.",
+  "tur": "sahte",
+  "alan": "kod",
+  "beklenen": {
+   "karar": "sahte",
+   "kural": "BILGIISTE",
+   "neden": "Şifre, kod ya da kart bilgisi istiyor. Hiçbir kurum bunu mesajla istemez.",
+   "klasor": "Gereksiz",
+   "alt": "",
+   "koruma": ""
+  }
+ },
+ {
+  "gonderen": "",
+  "metin": "Doğrulama kodunuz 5521. Hesabınız kapatılacak, onaylamak için tıklayın: hesap-onay.xyz",
+  "tur": "sahte",
+  "alan": "kod",
+  "beklenen": {
+   "karar": "sahte",
+   "kural": "SAHTEADRES",
+   "neden": "Acele ettirip güvenilmez bir adrese yolluyor: hesap-onay.xyz.",
+   "klasor": "Gereksiz",
+   "alt": "",
+   "koruma": ""
+  }
+ },
+ {
+  "gonderen": "",
+  "metin": "VIP kodunuz 7777 ile 500 TL deneme bonusu hesabınızda. Betlife giriş yapın.",
+  "tur": "sahte",
+  "alan": "kod",
+  "beklenen": {
+   "karar": "bahis",
+   "kural": "BAHIS",
+   "neden": "Bahis veya kumar mesajı.",
+   "klasor": "Gereksiz",
+   "alt": "",
+   "koruma": ""
+  }
+ },
+ {
+  "gonderen": "E-DEVLET",
+  "metin": "Sosyal destek başvurunuz onaylandı. 6.500 TL için e-devlet-destek.site",
+  "tur": "sahte",
+  "alan": "kamu",
+  "beklenen": {
+   "karar": "sahte",
+   "kural": "SAHTEADRES",
+   "neden": "Kurum adını taklit eden bir adrese yolluyor: e-devlet-destek.site.",
+   "klasor": "Gereksiz",
+   "alt": "",
+   "koruma": ""
+  }
+ },
+ {
+  "gonderen": "",
+  "metin": "SGK: Prim borcunuzdan dolayı hacizden önce son gün. Ödeme: sgk-borc.top",
+  "tur": "sahte",
+  "alan": "kamu",
+  "beklenen": {
+   "karar": "sahte",
+   "kural": "HUKUKLINK",
+   "neden": "Hukuki bir konuyla korkutup sgk-borc.top adresine yolluyor. Resmî tebligat e-Devlet ve UYAP’tan gelir.",
+   "klasor": "Gereksiz",
+   "alt": "",
+   "koruma": ""
+  }
+ },
+ {
+  "gonderen": "",
+  "metin": "Adınıza 1.506 TL trafik cezası kesilmiştir. %25 indirimle ödeyin: egm-ceza.link",
+  "tur": "sahte",
+  "alan": "kamu",
+  "beklenen": {
+   "karar": "sahte",
+   "kural": "SAHTEADRES",
+   "neden": "Acele ettirip güvenilmez bir adrese yolluyor: egm-ceza.link.",
+   "klasor": "Gereksiz",
+   "alt": "",
+   "koruma": ""
+  }
+ },
+ {
+  "gonderen": "",
+  "metin": "Turkcell: Hattınız 24 saat içinde kapatılacaktır. Güncelleme için turkcell-guncelle.xyz",
+  "tur": "sahte",
+  "alan": "operator",
+  "beklenen": {
+   "karar": "sahte",
+   "kural": "SAHTEADRES",
+   "neden": "Kurum adını taklit eden bir adrese yolluyor: turkcell-guncelle.xyz.",
+   "klasor": "Gereksiz",
+   "alt": "",
+   "koruma": ""
+  }
+ },
+ {
+  "gonderen": "",
+  "metin": "Elektrik borcunuz nedeniyle bugün kesinti yapılacaktır. Hemen ödeyin: enerji-odeme.click",
+  "tur": "sahte",
+  "alan": "fatura",
+  "beklenen": {
+   "karar": "sahte",
+   "kural": "SAHTEADRES",
+   "neden": "Acele ettirip güvenilmez bir adrese yolluyor: enerji-odeme.click.",
+   "klasor": "Gereksiz",
+   "alt": "",
+   "koruma": ""
+  }
+ },
+ {
+  "gonderen": "",
+  "metin": "MHRS randevunuz iptal edildi. Yeniden onaylamak için T.C. kimlik numaranızı girin: mhrs-onay.top",
+  "tur": "sahte",
+  "alan": "randevu",
+  "beklenen": {
+   "karar": "sahte",
+   "kural": "SAHTEADRES",
+   "neden": "Kurum adını taklit eden bir adrese yolluyor: mhrs-onay.top.",
+   "klasor": "Gereksiz",
+   "alt": "",
+   "koruma": ""
+  }
+ },
+ {
+  "gonderen": "YURTICI KARGO",
+  "metin": "Gönderiniz teslimata hazır ancak adres doğrulanamadı: yurticikargo-tr.com/onay",
+  "tur": "sahte",
+  "alan": "kargo",
+  "beklenen": {
+   "karar": "sahte",
+   "kural": "SAHTEADRES",
+   "neden": "Kurum adını taklit eden bir adrese yolluyor: yurticikargo-tr.com.",
+   "klasor": "Gereksiz",
+   "alt": "",
+   "koruma": ""
+  }
+ },
+ {
+  "gonderen": "",
+  "metin": "DHL: 4512398761 nolu paketiniz için 19,99 TL ithalat vergisi. Ödeme dhl-gumruk.info",
+  "tur": "sahte",
+  "alan": "kargo",
+  "beklenen": {
+   "karar": "sahte",
+   "kural": "SAHTEADRES",
+   "neden": "Kurum adını taklit eden bir adrese yolluyor: dhl-gumruk.info.",
+   "klasor": "Gereksiz",
+   "alt": "",
+   "koruma": ""
+  }
+ },
+ {
+  "gonderen": "",
+  "metin": "PTT kargonuz iade ediliyor. Durdurmak için hemen giriş yapın https://ptt.kargo-tr.net",
+  "tur": "sahte",
+  "alan": "kargo",
+  "beklenen": {
+   "karar": "sahte",
+   "kural": "SAHTEADRES",
+   "neden": "Kurum adını taklit eden bir adrese yolluyor: ptt.kargo-tr.net.",
+   "klasor": "Gereksiz",
+   "alt": "",
+   "koruma": ""
+  }
+ },
+ {
+  "gonderen": "",
+  "metin": "Kargonuz beklemede, posta kodu hatalı. 24 saat içinde güncelleyin: bit.ly/3xK9",
+  "tur": "sahte",
+  "alan": "kargo",
+  "beklenen": {
+   "karar": "sahte",
+   "kural": "SAHTELINK",
+   "neden": "Acele ettiriyor ve link tanımadığım bit.ly adresine gidiyor.",
+   "klasor": "Gereksiz",
+   "alt": "",
+   "koruma": ""
+  }
+ },
+ {
+  "gonderen": "",
+  "metin": "Trendyol siparişiniz iptal ediliyor! Onaylamak için trendyol-destek.com",
+  "tur": "sahte",
+  "alan": "kargo",
+  "beklenen": {
+   "karar": "sahte",
+   "kural": "SAHTEADRES",
+   "neden": "Kurum adını taklit eden bir adrese yolluyor: trendyol-destek.com.",
+   "klasor": "Gereksiz",
+   "alt": "",
+   "koruma": ""
+  }
+ },
+ {
+  "gonderen": "ISBANK",
+  "metin": "Hesabınıza şüpheli giriş tespit edildi. Güvenlik için isbank-dogrula.com adresinden şifrenizi yenileyin.",
+  "tur": "sahte",
+  "alan": "banka",
+  "beklenen": {
+   "karar": "sahte",
+   "kural": "SAHTEADRES",
+   "neden": "Kurum adını taklit eden bir adrese yolluyor: isbank-dogrula.com.",
+   "klasor": "Gereksiz",
+   "alt": "",
+   "koruma": ""
+  }
+ },
+ {
+  "gonderen": "",
+  "metin": "Sayın müşterimiz, 5521 ile biten kartınız kullanıma kapatılmıştır. Açmak için kartacma.net",
+  "tur": "supheli",
+  "alan": "banka",
+  "beklenen": {
+   "karar": "emin",
+   "kural": "ISLEMLINK",
+   "neden": "Gerçek bir işleme benziyor ama linki tanımıyorum: kartacma.net. Kurumun kendi uygulamasından bak.",
+   "klasor": "Mesajlar",
+   "alt": "",
+   "koruma": ""
+  }
+ },
+ {
+  "gonderen": "",
+  "metin": "Kredi kartı aidat iadeniz için son gün. Kart no ve son kullanma tarihini bu numaraya iletin.",
+  "tur": "sahte",
+  "alan": "banka",
+  "beklenen": {
+   "karar": "sahte",
+   "kural": "BILGIISTE",
+   "neden": "Şifre, kod ya da kart bilgisi istiyor. Hiçbir kurum bunu mesajla istemez.",
+   "klasor": "Gereksiz",
+   "alt": "",
+   "koruma": ""
+  }
+ },
+ {
+  "gonderen": "0850 441 22 11",
+  "metin": "Garanti Bankası: kartınızdan 14.750 TL çekildi. Siz değilseniz 0850 441 22 11 arayın.",
+  "tur": "supheli",
+  "alan": "banka",
+  "beklenen": {
+   "karar": "emin",
+   "kural": "NUMARA",
+   "neden": "Kurum adına yazıyor ama göndereni o kurum değil. Verdiği numarayı arama, kurumu kendin bul.",
+   "klasor": "Mesajlar",
+   "alt": "",
+   "koruma": ""
+  }
+ },
+ {
+  "gonderen": "+90 532 111 22 33",
+  "metin": "Ziraat Bankası güvenlik birimi. Hesabınızdan 9.000 TL havale yapıldı, iptali için bizi arayın.",
+  "tur": "supheli",
+  "alan": "banka",
+  "beklenen": {
+   "karar": "emin",
+   "kural": "NUMARA",
+   "neden": "Kurum adına yazıyor ama sıradan bir telefon numarasından gelmiş. Verdiği numarayı arama, kurumu kendin bul.",
+   "klasor": "Mesajlar",
+   "alt": "",
+   "koruma": "banka"
+  }
+ },
+ {
+  "gonderen": "",
+  "metin": "Vakıfbank limit artışı! 100.000 TL ek limit onayınız için vakifbank.limit-artis.site",
+  "tur": "sahte",
+  "alan": "banka",
+  "beklenen": {
+   "karar": "sahte",
+   "kural": "SAHTEADRES",
+   "neden": "Kurum adını taklit eden bir adrese yolluyor: vakifbank.limit-artis.site.",
+   "klasor": "Gereksiz",
+   "alt": "",
+   "koruma": ""
+  }
+ },
+ {
+  "gonderen": "",
+  "metin": "Bu numaraya WhatsApp kodunuz geldi, yanlışlıkla size yolladım, kodu bana yazar mısınız?",
+  "tur": "sahte",
+  "alan": "kod",
+  "beklenen": {
+   "karar": "sahte",
+   "kural": "KODISTE",
+   "neden": "Telefonuna gelen kodu istiyor. Verirsen hesabını ele geçirir.",
+   "klasor": "Gereksiz",
+   "alt": "",
+   "koruma": ""
+  }
+ },
+ {
+  "gonderen": "",
+  "metin": "Hesabınızı korumak için gelen doğrulama kodunu bize iletiniz.",
+  "tur": "sahte",
+  "alan": "kod",
+  "beklenen": {
+   "karar": "sahte",
+   "kural": "BILGIISTE",
+   "neden": "Şifre, kod ya da kart bilgisi istiyor. Hiçbir kurum bunu mesajla istemez.",
+   "klasor": "Gereksiz",
+   "alt": "",
+   "koruma": ""
+  }
+ },
+ {
+  "gonderen": "",
+  "metin": "Instagram hesabınız 24 saat içinde silinecek. İtiraz formu: instagram-destek.help",
+  "tur": "sahte",
+  "alan": "kod",
+  "beklenen": {
+   "karar": "sahte",
+   "kural": "SAHTEADRES",
+   "neden": "Acele ettirip güvenilmez bir adrese yolluyor: instagram-destek.help.",
+   "klasor": "Gereksiz",
+   "alt": "",
+   "koruma": ""
+  }
+ },
+ {
+  "gonderen": "",
+  "metin": "e-Devlet: Hakkınızda 2.300 TL idari para cezası var. İndirimli öde: turkiye.gov-ceza.com",
+  "tur": "sahte",
+  "alan": "kamu",
+  "beklenen": {
+   "karar": "sahte",
+   "kural": "SAHTEADRES",
+   "neden": "Kurum adını taklit eden bir adrese yolluyor: turkiye.gov-ceza.com.",
+   "klasor": "Gereksiz",
+   "alt": "",
+   "koruma": ""
+  }
+ },
+ {
+  "gonderen": "SGK",
+  "metin": "Emekli ikramiyeniz 5.000 TL yatırılmıştır. Onay için sgk-onay.com.tr.vu",
+  "tur": "sahte",
+  "alan": "kamu",
+  "beklenen": {
+   "karar": "sahte",
+   "kural": "SAHTEADRES",
+   "neden": "Acele ettirip güvenilmez bir adrese yolluyor: sgk-onay.com.tr.vu.",
+   "klasor": "Gereksiz",
+   "alt": "",
+   "koruma": ""
+  }
+ },
+ {
+  "gonderen": "",
+  "metin": "Kira yardımı başvurunuz kabul edildi, IBAN bilgisi girin: kira-destek.org",
+  "tur": "supheli",
+  "alan": "kamu",
+  "beklenen": {
+   "karar": "emin",
+   "kural": "LINK",
+   "neden": "Linki tanımıyorum: kira-destek.org. Açmadan önce göndereni doğrula.",
+   "klasor": "Mesajlar",
+   "alt": "",
+   "koruma": ""
+  }
+ },
+ {
+  "gonderen": "VODAFONE",
+  "metin": "Hediye 50 GB kazandınız! Aktifleştir: vodafone-hediye.shop",
+  "tur": "sahte",
+  "alan": "operator",
+  "beklenen": {
+   "karar": "sahte",
+   "kural": "SAHTEADRES",
+   "neden": "Kurum adını taklit eden bir adrese yolluyor: vodafone-hediye.shop.",
+   "klasor": "Gereksiz",
+   "alt": "",
+   "koruma": ""
+  }
+ },
+ {
+  "gonderen": "",
+  "metin": "Hattınız adınıza başka kişide kayıtlı. IMEI kapatılacak, 0850 303 11 22 arayın.",
+  "tur": "sahte",
+  "alan": "operator",
+  "beklenen": {
+   "karar": "sahte",
+   "kural": "IMEI",
+   "neden": "Telefonun kapatılacak diye korkutuyor. IMEI durumunu e-Devlet’ten sorgula.",
+   "klasor": "Gereksiz",
+   "alt": "",
+   "koruma": ""
+  }
+ },
+ {
+  "gonderen": "ISKI",
+  "metin": "Su borcunuz için icra başlatılacak. Hemen öde: iski-tahsilat.com",
+  "tur": "sahte",
+  "alan": "fatura",
+  "beklenen": {
+   "karar": "sahte",
+   "kural": "HUKUKLINK",
+   "neden": "Hukuki bir konuyla korkutup iski-tahsilat.com adresine yolluyor. Resmî tebligat e-Devlet ve UYAP’tan gelir.",
+   "klasor": "Gereksiz",
+   "alt": "",
+   "koruma": ""
+  }
+ },
+ {
+  "gonderen": "",
+  "metin": "Hastane randevu ücretiniz 45 TL ödenmedi. mhrs-odeme.com",
+  "tur": "sahte",
+  "alan": "randevu",
+  "beklenen": {
+   "karar": "sahte",
+   "kural": "SAHTEADRES",
+   "neden": "Kurum adını taklit eden bir adrese yolluyor: mhrs-odeme.com.",
+   "klasor": "Gereksiz",
+   "alt": "",
+   "koruma": ""
+  }
+ },
+ {
+  "gonderen": "",
+  "metin": "5521 numaralı üye, hesabına 750 TL yatırıldı. Bakiye: 750 TL. Şimdi oyna betnova.live",
+  "tur": "sahte",
+  "alan": "bahis",
+  "beklenen": {
+   "karar": "bahis",
+   "kural": "BAHIS",
+   "neden": "Bahis veya kumar mesajı.",
+   "klasor": "Gereksiz",
+   "alt": "",
+   "koruma": ""
+  }
+ },
+ {
+  "gonderen": "",
+  "metin": "Onay kodun 4455! Bu kodla 1000 TL freebet al",
+  "tur": "sahte",
+  "alan": "bahis",
+  "beklenen": {
+   "karar": "bahis",
+   "kural": "BAHIS",
+   "neden": "Bahis veya kumar mesajı.",
+   "klasor": "Gereksiz",
+   "alt": "",
+   "koruma": ""
+  }
+ },
+ {
+  "gonderen": "",
+  "metin": "Siparişin hazır: 200 freespin. Takip no 88219933. Hemen gir",
+  "tur": "sahte",
+  "alan": "bahis",
+  "beklenen": {
+   "karar": "bahis",
+   "kural": "BAHIS",
+   "neden": "Bahis veya kumar mesajı.",
+   "klasor": "Gereksiz",
+   "alt": "",
+   "koruma": ""
+  }
+ },
+ {
+  "gonderen": "PERDECI",
+  "metin": "Yeni sezon perde modellerimiz mağazamızda, bekleriz.",
+  "tur": "ayar",
+  "ayar": "{\"atGonderen\":[\"perdeci\"]}",
+  "beklenen": {
+   "karar": "reklam",
+   "kural": "BENIMAT",
+   "neden": "Bu göndereni sen gereksize attın.",
+   "klasor": "Gereksiz",
+   "alt": "",
+   "koruma": ""
+  }
+ },
+ {
+  "gonderen": "PERDECI",
+  "metin": "Yeni sezon perde modellerimiz mağazamızda, bekleriz.",
+  "tur": "ayar",
+  "ayar": "{\"atKelime\":[\"Perde\"]}",
+  "beklenen": {
+   "karar": "reklam",
+   "kural": "BENIMAT",
+   "neden": "“Perde” geçen mesajları sen gereksize attın.",
+   "klasor": "Gereksiz",
+   "alt": "",
+   "koruma": ""
+  }
+ },
+ {
+  "gonderen": "PERDECI",
+  "metin": "Yeni sezon perde modellerimiz mağazamızda, bekleriz.",
+  "tur": "ayar",
+  "ayar": "{\"atKelime\":[\"a\",\"ve\",\"kargo\",\"\"]}",
+  "beklenen": {
+   "karar": "gecer",
+   "kural": "SADE",
+   "neden": "Şüpheli bir şey görmedim.",
+   "klasor": "Mesajlar",
+   "alt": "",
+   "koruma": ""
+  }
+ },
+ {
+  "gonderen": "AKBANK",
+  "metin": "Akbank Mobil giriş şifreniz: 482913. Kimseyle paylaşmayın.",
+  "tur": "ayar",
+  "ayar": "{\"atGonderen\":[\"AKBANK\"],\"atKelime\":[\"akbank\"]}",
+  "beklenen": {
+   "karar": "gecer",
+   "kural": "KOD",
+   "neden": "Doğrulama kodu, hep geçer.",
+   "klasor": "Mesajlar",
+   "alt": "",
+   "koruma": "kod"
+  }
+ },
+ {
+  "gonderen": "GARANTIBBVA",
+  "metin": "1234 ile biten kartınızla perde alışverişinde 1.250,00 TL harcama yapıldı.",
+  "tur": "ayar",
+  "ayar": "{\"atKelime\":[\"perde\"]}",
+  "beklenen": {
+   "karar": "gecer",
+   "kural": "TANIDIK",
+   "neden": "Garanti BBVA adı geçiyor, şüpheli bir şey yok.",
+   "klasor": "İşlemler",
+   "alt": "Finans",
+   "koruma": "banka"
+  }
+ },
+ {
+  "gonderen": "GARANTIBBVA",
+  "metin": "1234 ile biten kartınızla perde alışverişinde 1.250,00 TL harcama yapıldı.",
+  "tur": "ayar",
+  "ayar": "{\"atGonderen\":[\"GARANTIBBVA\"]}",
+  "beklenen": {
+   "karar": "reklam",
+   "kural": "BENIMAT",
+   "neden": "Bu göndereni sen gereksize attın.",
+   "klasor": "Gereksiz",
+   "alt": "",
+   "koruma": "banka"
+  }
+ },
+ {
+  "gonderen": "MODA",
+  "metin": "Efsane indirim, sepette %50, kupon YENI. RET yaz 1234 gönder",
+  "tur": "ayar",
+  "ayar": "{\"gecKelime\":[\"kupon yeni\"]}",
+  "beklenen": {
+   "karar": "gecer",
+   "kural": "BENIMGEC",
+   "neden": "“kupon yeni” geçen mesajları sen geçirdin.",
+   "klasor": "Mesajlar",
+   "alt": "",
+   "koruma": ""
+  }
+ },
+ {
+  "gonderen": "MODA",
+  "metin": "Efsane indirim, sepette %50, kupon YENI. RET yaz 1234 gönder",
+  "tur": "ayar",
+  "ayar": "{\"gecGonderen\":[],\"gecenler\":[\"MODA\"],\"atGonderen\":[\"MODA\"]}",
+  "beklenen": {
+   "karar": "gecer",
+   "kural": "BENIMGEC",
+   "neden": "Bu göndereni sen geçenler listesine ekledin.",
+   "klasor": "Mesajlar",
+   "alt": "",
+   "koruma": ""
+  }
+ },
+ {
+  "gonderen": "0850 3",
+  "metin": "PTT: Paketiniz gümrükte. 34,90 TL ödeyin: https://pttkargo-odeme.xyz",
+  "tur": "ayar",
+  "ayar": "{\"gecKelime\":[\"paketiniz gümrükte\"]}",
+  "beklenen": {
+   "karar": "sahte",
+   "kural": "SAHTEADRES",
+   "neden": "Kurum adını taklit eden bir adrese yolluyor: pttkargo-odeme.xyz.",
+   "klasor": "Gereksiz",
+   "alt": "",
+   "koruma": ""
   }
  }
 ]

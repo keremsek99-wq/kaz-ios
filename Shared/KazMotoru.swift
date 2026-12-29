@@ -10,6 +10,8 @@ struct Karar: Codable, Equatable {
     var klasor: String
     /// Finans, Siparişler, Hatırlatmalar, Operatör, Kamu ya da boş
     var alt: String
+    /// Koruma katmanının tanıdığı tür: kod, banka, kargo, randevu, fatura, operator, kamu ya da boş
+    var koruma: String
 }
 
 /// Test sayfasında ölçülen kural motorunu (engine.js) olduğu gibi çalıştırır.
@@ -46,5 +48,27 @@ final class KazMotoru {
               baglam.exception == nil, sonuc.isString,
               let veri = sonuc.toString()?.data(using: .utf8) else { return nil }
         return try? JSONDecoder().decode(Karar.self, from: veri)
+    }
+
+    /// Kelime kural olamıyorsa nedenini, uygunsa nil döner.
+    func kelimeHatasi(_ kelime: String) -> String? {
+        guard let sonuc = metinIsle("kelimeHatasi", kelime) else { return "Kural şu an denetlenemedi." }
+        return sonuc.isEmpty ? nil : sonuc
+    }
+
+    /// Mesajdan kural olabilecek kelimeler.
+    func kelimeAdaylari(_ metin: String) -> [String] {
+        guard let veri = metinIsle("kelimeAdaylari", String(metin.prefix(2000)))?.data(using: .utf8) else { return [] }
+        return (try? JSONDecoder().decode([String].self, from: veri)) ?? []
+    }
+
+    private func metinIsle(_ ad: String, _ metin: String) -> String? {
+        kilit.lock()
+        defer { kilit.unlock() }
+        guard let baglam, islev != nil else { return nil }
+        baglam.exception = nil
+        guard let sonuc = baglam.objectForKeyedSubscript(ad)?.call(withArguments: [metin]),
+              baglam.exception == nil, sonuc.isString else { return nil }
+        return sonuc.toString()
     }
 }

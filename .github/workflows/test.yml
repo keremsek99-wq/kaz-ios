@@ -1,5 +1,5 @@
 name: Test
-on: workflow_dispatch   # yalnızca elle; özel repoda macOS dakikası harcar
+on: workflow_dispatch   # yalnızca elle
 permissions: { contents: read }
 jobs:
   test:
@@ -8,9 +8,16 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: node tools/fixtures.js && git diff --exit-code Tests/fixtures.json
+      - run: node tools/koruma_testi.js && tools/gizlilik_denetimi.sh
       - run: brew install xcodegen && xcodegen generate
       - name: Derle ve test et
         run: |
           SIM=$(xcrun simctl list devices available -j | python3 -c "import json,sys; d=json.load(sys.stdin)['devices']; print([x['udid'] for k in sorted(d) if 'iOS' in k for x in d[k] if x['name'].startswith('iPhone')][-1])")
           set -o pipefail
-          xcodebuild test -project Kaz.xcodeproj -scheme Kaz -destination "id=$SIM" CODE_SIGNING_ALLOWED=NO | tail -80
+          xcodebuild test -project Kaz.xcodeproj -scheme Kaz -destination "id=$SIM" CODE_SIGNING_ALLOWED=NO -resultBundlePath "$RUNNER_TEMP/kaz.xcresult" | tail -150
+      - name: Ekran görüntülerini çıkar
+        if: always()
+        run: xcrun xcresulttool export attachments --path "$RUNNER_TEMP/kaz.xcresult" --output-path "$RUNNER_TEMP/ekranlar" || true
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: ekranlar, path: "${{ runner.temp }}/ekranlar", if-no-files-found: warn, retention-days: 14 }
