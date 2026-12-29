@@ -53,7 +53,7 @@ struct KurulumIcerik: View {
 
     var body: some View {
         VStack(alignment: .leading, spacing: 24) {
-            if yazi.isAccessibilitySize {
+            if yazi > .xLarge { // kaz yanında durunca "Yolunacak" küçük ekrana sığmıyor
                 slogan
             } else {
                 HStack(alignment: .top) {

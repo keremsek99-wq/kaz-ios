@@ -222,5 +222,5 @@ function kaz(sender,text,opts){
   }
   if(kod&&o.kodlar==='İşlemler')k=['İşlemler',''];
   if((o.kapali||[]).includes(k[0]))k=['Mesajlar',''];
-  return JSON.stringify({karar,kural,neden,klasor:k[0],alt:k[1],koruma:r[3]||''});
+  return JSON.stringify({karar,kural,neden,klasor:k[0],alt:k[1],koruma:kod?'kod':r[3]||''});
 }

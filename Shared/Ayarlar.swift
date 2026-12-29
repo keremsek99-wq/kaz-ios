@@ -91,7 +91,13 @@ struct Ayarlar: Codable, Equatable {
     }
 
     private static func ayni(_ a: String, _ b: String) -> Bool {
-        a.compare(b, options: [.caseInsensitive, .diacriticInsensitive], locale: Locale(identifier: "tr_TR")) == .orderedSame
+        duz(a) == duz(b)
+    }
+
+    /// Motordaki sadeleştirmeyle aynı: PERDECI ile perdeci (I/ı) aynı gönderendir.
+    private static func duz(_ s: String) -> String {
+        let tr = Locale(identifier: "tr_TR")
+        return s.lowercased(with: tr).folding(options: .diacriticInsensitive, locale: tr).replacingOccurrences(of: "ı", with: "i")
     }
 
     var motorJSON: String {

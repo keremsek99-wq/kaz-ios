@@ -114,7 +114,7 @@ struct AnaEkran: View {
 
     private func sonuc(_ k: Karar) -> some View {
         VStack(alignment: .leading, spacing: 8) {
-            Text(k.alt.isEmpty ? k.klasor : "\(k.klasor) › \(k.alt)").font(.kaz(26))
+            Text(k.alt.isEmpty ? k.klasor : "\(k.klasor) › \(k.alt)").font(.kaz(26)).dynamicTypeSize(...DynamicTypeSize.accessibility1)
             Text(k.neden)
             if k.klasor == "Gereksiz" || k.klasor == "Promosyonlar" {
                 Button("Bu mesaj gereksiz değildi") { duzelt(.gecsin) }.buttonStyle(KazDugmesi())
