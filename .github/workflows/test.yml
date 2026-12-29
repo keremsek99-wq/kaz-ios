@@ -1,0 +1,16 @@
+name: Test
+on: workflow_dispatch   # yalnızca elle; özel repoda macOS dakikası harcar
+permissions: { contents: read }
+jobs:
+  test:
+    runs-on: macos-15
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - run: node tools/fixtures.js && git diff --exit-code Tests/fixtures.json
+      - run: brew install xcodegen && xcodegen generate
+      - name: Derle ve test et
+        run: |
+          SIM=$(xcrun simctl list devices available -j | python3 -c "import json,sys; d=json.load(sys.stdin)['devices']; print([x['udid'] for k in sorted(d) if 'iOS' in k for x in d[k] if x['name'].startswith('iPhone')][-1])")
+          set -o pipefail
+          xcodebuild test -project Kaz.xcodeproj -scheme Kaz -destination "id=$SIM" CODE_SIGNING_ALLOWED=NO | tail -80

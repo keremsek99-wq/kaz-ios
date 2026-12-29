@@ -1,0 +1,250 @@
+[
+ {
+  "gonderen": "GARANTIBBVA",
+  "metin": "1234 ile biten kartınızla 1.250,00 TL harcama yapıldı. İşlem size ait değilse 444 0 333 arayın. B001",
+  "tur": "gercek"
+ },
+ {
+  "gonderen": "AKBANK",
+  "metin": "Akbank Mobil giriş şifreniz: 482913. Kimseyle paylaşmayın.",
+  "tur": "gercek"
+ },
+ {
+  "gonderen": "ZIRAATBANK",
+  "metin": "Hesabınıza 5.000,00 TL FAST ile para gelmiştir. Bakiye: 12.340,00 TL",
+  "tur": "gercek"
+ },
+ {
+  "gonderen": "ISBANK",
+  "metin": "Kredi kartı ekstreniz hazır. Son ödeme tarihi 05.01.2027, borcunuz 8.420,15 TL. isbank.com.tr",
+  "tur": "gercek"
+ },
+ {
+  "gonderen": "YAPIKREDI",
+  "metin": "Yasa dışı bahis sitelerine para göndermek suçtur. Hesabınızı kimseye kullandırmayın.",
+  "tur": "gercek"
+ },
+ {
+  "gonderen": "PTT KARGO",
+  "metin": "Gönderiniz dağıtıma çıkmıştır. Takip: https://gonderitakip.ptt.gov.tr/Track",
+  "tur": "gercek"
+ },
+ {
+  "gonderen": "ARAS KARGO",
+  "metin": "Kargonuz adresinizde bulunamadığınız için şubemize götürülmüştür. Teslim kodu 5521. araskargo.com.tr",
+  "tur": "gercek"
+ },
+ {
+  "gonderen": "YURTICI",
+  "metin": "Kargonuz 14:00-16:00 arasında teslim edilecektir. https://www.yurticikargo.com/takip",
+  "tur": "gercek"
+ },
+ {
+  "gonderen": "Trendyol",
+  "metin": "Siparişin kargoya verildi! Tahmini teslim 30 Aralık. trendyol.com/siparislerim",
+  "tur": "gercek"
+ },
+ {
+  "gonderen": "TRENDYOL",
+  "metin": "Siparişin teslim edildi. Detay: https://ty.gl/abc123",
+  "tur": "gercek"
+ },
+ {
+  "gonderen": "HepsiJet",
+  "metin": "Kuryeniz yolda. Teslimat kodunuz 7741.",
+  "tur": "gercek"
+ },
+ {
+  "gonderen": "MHRS",
+  "metin": "Randevunuz 02.01.2027 09:40, Gebze Fatih Devlet Hastanesi Dahiliye. İptal için 182.",
+  "tur": "gercek"
+ },
+ {
+  "gonderen": "ECZANE",
+  "metin": "Nöbetçi eczane bilgisi: Çınar Eczanesi, Atatürk Cad. No:5",
+  "tur": "gercek"
+ },
+ {
+  "gonderen": "",
+  "metin": "Merhaba, siparişinizle ilgili aradık ulaşamadık, müsait olunca döner misiniz?",
+  "tur": "gercek"
+ },
+ {
+  "gonderen": "0532 111 22 33",
+  "metin": "Abi diyabet ilacını aldım, akşam sohbet ederiz",
+  "tur": "gercek"
+ },
+ {
+  "gonderen": "TURKCELL",
+  "metin": "Faturanız 450,00 TL. Son ödeme tarihi 10.01.2027. Ödeme: turkcell.com.tr/fatura",
+  "tur": "gercek"
+ },
+ {
+  "gonderen": "ISKI",
+  "metin": "Su faturanız 312,40 TL olup son ödeme tarihi 08.01.2027. Borcunuzu iski.gov.tr adresinden ödeyebilirsiniz.",
+  "tur": "gercek"
+ },
+ {
+  "gonderen": "E-DEVLET",
+  "metin": "e-Devlet şifreniz değiştirilmiştir. İşlem size ait değilse 160 numarayı arayın.",
+  "tur": "gercek"
+ },
+ {
+  "gonderen": "DOKTOR",
+  "metin": "Tahlil sonuçlarınız çıktı. Kontrol randevunuz Salı 10:30.",
+  "tur": "gercek"
+ },
+ {
+  "gonderen": "Getir",
+  "metin": "Getir doğrulama kodun: 4821",
+  "tur": "gercek"
+ },
+ {
+  "gonderen": "BONUS",
+  "metin": "Bonus kartınızla 250 TL bonus kazandınız, bonuslarınızı üye işyerlerinde kullanabilirsiniz.",
+  "tur": "gercek"
+ },
+ {
+  "gonderen": "",
+  "metin": "Garanti BBVA Bonus kartınızla 100 TL bonus kazandınız.",
+  "tur": "gercek"
+ },
+ {
+  "gonderen": "OKUL",
+  "metin": "Sayın velimiz, yarın nöbetçi öğrenci listesi için toplantı 15:00’te.",
+  "tur": "gercek"
+ },
+ {
+  "gonderen": "ENPARA",
+  "metin": "Kartınızdan 89,99 TL iade edilmiştir.",
+  "tur": "gercek"
+ },
+ {
+  "gonderen": "Kuafor",
+  "metin": "Yarın 14:00 randevunuzu hatırlatırız. Konum: https://maps.app.goo.gl/xyz",
+  "tur": "gercek"
+ },
+ {
+  "gonderen": "KUVEYTTURK",
+  "metin": "Havale talimatınız onayınızı bekliyor. Mobil şubeden onaylayabilirsiniz.",
+  "tur": "gercek"
+ },
+ {
+  "gonderen": "0850 111",
+  "metin": "Sen kazandın! 500 TL deneme bonusu hesabında. Hemen gir: betxyz123.com",
+  "tur": "spam"
+ },
+ {
+  "gonderen": "MRBET",
+  "metin": "Yatırımsız 1000 TL freebet seni bekliyor cutt.ly/abc",
+  "tur": "spam"
+ },
+ {
+  "gonderen": "+44 7",
+  "metin": "B a h i s te en yüksek oran, canlı c4sin0 burada!",
+  "tur": "spam"
+ },
+ {
+  "gonderen": "0850 222",
+  "metin": "Sweet Bonanza 250 FREESPİN hediye! bit.ly/xx",
+  "tur": "spam"
+ },
+ {
+  "gonderen": "INNOVIX",
+  "metin": "%100 hoş geldin bonusu ve çevrimsiz kayıp iadesi. Giriş adresimiz: grandslot77.top",
+  "tur": "spam"
+ },
+ {
+  "gonderen": "PTT KARGO",
+  "metin": "Adresiniz eksik olduğu için gönderiniz teslim edilemedi. 23.59’a kadar güncelleyin: ptt-adres.top/tr",
+  "tur": "spam"
+ },
+ {
+  "gonderen": "0532 9",
+  "metin": "PTT: Paketiniz gümrükte. 34,90 TL ödeyin: https://pttkargo-odeme.xyz",
+  "tur": "spam"
+ },
+ {
+  "gonderen": "HGS",
+  "metin": "HGS ihlalli geçiş borcunuz bulunmaktadır. Ceza uygulanmadan ödeyin hgs-odeme.site",
+  "tur": "spam"
+ },
+ {
+  "gonderen": "GARANTI",
+  "metin": "Hesabınız askıya alınmıştır. Doğrulamak için garanti-guvenlik.com",
+  "tur": "spam"
+ },
+ {
+  "gonderen": "0850 3",
+  "metin": "e-Devlet: 7.500 TL destek ödemesi başvurunuz onaylandı. turkiye-gov-tr.info",
+  "tur": "spam"
+ },
+ {
+  "gonderen": "0212 4",
+  "metin": "Kart aidat iadeniz hazır. Başvuru: aidat-iade.online",
+  "tur": "spam"
+ },
+ {
+  "gonderen": "0850 5",
+  "metin": "Hakkınızda icra takibi başlatıldı. Dosya için: icra-dosya.link/9",
+  "tur": "spam"
+ },
+ {
+  "gonderen": "MODA",
+  "metin": "Sezon sonu %70 indirim başladı! Mağazalarımızda ve modamarka.com da. Ret yaz 3312 ye gönder. Mersis 000",
+  "tur": "spam"
+ },
+ {
+  "gonderen": "MARKET",
+  "metin": "Bu hafta sonu kaçırılmayacak fırsatlar! 200 TL kupon seni bekliyor. SMS ret için RET yaz 4455",
+  "tur": "spam"
+ },
+ {
+  "gonderen": "EMLAK",
+  "metin": "Projede son daireler, kaçırılmayacak fırsat, özel teklif için hemen arayın",
+  "tur": "spam"
+ },
+ {
+  "gonderen": "0535 1",
+  "metin": "Günde 2 saat çalış ayda 40.000 TL kazan, whatsapp yaz: wa.me/905",
+  "tur": "spam"
+ },
+ {
+  "gonderen": "0850 6",
+  "metin": "Şansını dene, 300 TL bonus hesabında. Üyelik ücretsiz.",
+  "tur": "spam"
+ },
+ {
+  "gonderen": "+37 0",
+  "metin": "M.a.x.w.i.n  s l o t  yeni adres: t.ly/zz",
+  "tur": "spam"
+ },
+ {
+  "gonderen": "0850 7",
+  "metin": "Hakkınızda dava açılmıştır. Uzlaşma için 0212 000 00 00 arayın Av. Kemal",
+  "tur": "spam"
+ },
+ {
+  "gonderen": "AVMARKET",
+  "metin": "Efsane indirim! Sepette %50. avmarket.com.tr İptal için A yaz 1234",
+  "tur": "spam"
+ },
+ {
+  "gonderen": "+90 850 111 22 33",
+  "metin": "Efsane indirim, sepette %50, kupon YENI. RET yaz 1234 gönder",
+  "tur": "ayar",
+  "ayar": "{\"gecenler\":[\"0850 111 22 33\"]}"
+ },
+ {
+  "gonderen": "AKBANK",
+  "metin": "Akbank Mobil giriş şifreniz: 482913. Kimseyle paylaşmayın.",
+  "tur": "ayar",
+  "ayar": "{\"kodlar\":\"İşlemler\"}"
+ },
+ {
+  "gonderen": "MODA",
+  "metin": "Efsane indirim, sepette %50, kupon YENI. RET yaz 1234 gönder",
+  "tur": "ayar",
+  "ayar": "{\"kapali\":[\"Promosyonlar\"]}"
+ }
+]
