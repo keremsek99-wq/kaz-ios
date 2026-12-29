@@ -4,6 +4,7 @@ import SwiftUI
 struct KazApp: App {
     @State private var ayarlar = Ayarlar.oku()
     @AppStorage("kurulumBitti") private var kurulumBitti = false
+    @AppStorage("acilisSayisi") private var acilisSayisi = 0
 
     var body: some Scene {
         WindowGroup {
@@ -16,6 +17,7 @@ struct KazApp: App {
             }
             .preferredColorScheme(.light)
             .onChange(of: ayarlar) { _, yeni in yeni.kaydet() }
+            .task { acilisSayisi += 1 }
         }
     }
 }

@@ -82,6 +82,7 @@ targets:
     platform: iOS
     sources:
       - { path: Tests/MotorTestleri.swift }
+      - { path: Tests/EkranTestleri.swift }
       - { path: Tests/fixtures.json, buildPhase: resources }
     dependencies:
       - target: Kaz
