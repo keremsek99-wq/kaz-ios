@@ -2,7 +2,7 @@
 
 Bilinmeyen gönderenlerden gelen SMS'leri Mesajlar, İşlemler, Promosyonlar ve Gereksiz klasörlerine ayırır. Mesajlar telefondan çıkmaz, ağ erişimi yoktur.
 
-**Durum: taslak.** Swift sözdizimi denetlendi; Xcode ile hiç derlenmedi, telefonda hiç denenmedi.
+**Durum: taslak.** Simülatörde derlenip testlerden geçti; telefonda henüz denenmedi.
 
 ## Yapı
 
@@ -12,13 +12,22 @@ Bilinmeyen gönderenlerden gelen SMS'leri Mesajlar, İşlemler, Promosyonlar ve 
 - `App/`: kurulum, mesaj sorma, "Hep geçer" listesi, klasör ayarları.
 - `Tests/`: 49 örnek mesajda telefondaki kararın Node'daki kararla aynı olduğunu denetler. Mesajların hepsi bu proje için yazıldı.
 
-## İlk derleme
+## Test
 
-1. `project.yml` içinde `KAZ_BUNDLE_ID` ve `KAZ_APP_GROUP` değerlerini kendininkiyle değiştir.
-2. Özel bir GitHub reposuna koy.
-3. Actions sekmesinden "Test" işini elle başlat. macOS dakikası harcar, kendiliğinden çalışmaz.
+Actions > Test > Run workflow. İmzasız derler, simülatörde testleri çalıştırır.
 
-TestFlight için ayrıca Apple hesabında App Group, iki bundle id ve imza gerekir; bu iş akışında yok.
+## TestFlight (yalnızca dahili)
+
+Actions > TestFlight > Run workflow. Yalnızca elle başlar.
+
+- `upload` kapalı (varsayılan): imzalı arşiv ve paket üretir, Apple'a doğrulatır, yüklemez.
+- `upload` açık: aynı paketi App Store Connect'e yükler.
+
+Paket "TestFlight Internal Only" olarak işaretlenir. Yüklemeden sonra App Store Connect'te build numarasının altında "Internal" yazdığını kontrol et.
+
+Gereken secret'lar: `IOS_DIST_P12_BASE64`, `IOS_DIST_P12_PASSWORD`, `ASC_KEY_ID`, `ASC_ISSUER_ID`, `ASC_KEY_P8_BASE64`, `APPLE_TEAM_ID`, `ASC_APP_ID`. Profiller secret değildir; `scripts/asc_signing.py` onları App Store Connect API ile getirir ya da oluşturur.
+
+"App Group portalda atanmadı" hatası: Apple geliştirici portalında `group.com.keremsekerci.kaz` grubunu iki bundle ID'ye de ata, "Kaz App Store" ve "Kaz Filtre App Store" profillerini sil, işi yeniden başlat.
 
 ## Kuralları güncelleme
 
