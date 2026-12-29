@@ -1,15 +1,22 @@
 name: Kaz
 options:
-  bundleIdPrefix: com.ORNEK
+  bundleIdPrefix: com.keremsekerci
   deploymentTarget: { iOS: "18.0" }
 settings:
   base:
     SWIFT_VERSION: "5.0"
     MARKETING_VERSION: "0.1.0"
     CURRENT_PROJECT_VERSION: "1"
-    KAZ_BUNDLE_ID: com.ORNEK.kaz        # DEĞİŞTİR: kendi bundle id'n
-    KAZ_APP_GROUP: group.com.ORNEK.kaz  # DEĞİŞTİR: Apple hesabında açılacak App Group
+    KAZ_BUNDLE_ID: com.keremsekerci.kaz
+    KAZ_APP_GROUP: group.com.keremsekerci.kaz
     TARGETED_DEVICE_FAMILY: "1"
+    DEVELOPMENT_TEAM: Y2QMC43SDB
+    CODE_SIGN_STYLE: Manual
+    CODE_SIGN_IDENTITY: "Apple Distribution"
+# Profil adlarını scripts/testflight.sh yazar; Test iş akışı imzasız derler.
+configFiles:
+  Debug: Config/Signing.xcconfig
+  Release: Config/Signing.xcconfig
 targets:
   Kaz:
     type: application
@@ -23,6 +30,8 @@ targets:
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: $(KAZ_BUNDLE_ID)
+        PROVISIONING_PROFILE_SPECIFIER: $(KAZ_PROFILE_APP)
+        TARGETED_DEVICE_FAMILY: "1"
         ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
     info:
       path: App/Info.plist
@@ -50,6 +59,10 @@ targets:
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: $(KAZ_BUNDLE_ID).filtre
+        PROVISIONING_PROFILE_SPECIFIER: $(KAZ_PROFILE_FILTER)
+        TARGETED_DEVICE_FAMILY: "1"
+        SKIP_INSTALL: YES
+        APPLICATION_EXTENSION_API_ONLY: YES
     info:
       path: Filter/Info.plist
       properties:
@@ -80,3 +93,4 @@ schemes:
   Kaz:
     build: { targets: { Kaz: all, KazTests: [test] } }
     test: { targets: [KazTests] }
+    archive: { config: Release }
